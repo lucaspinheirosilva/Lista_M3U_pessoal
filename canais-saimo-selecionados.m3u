@@ -1,420 +1,420 @@
 #EXTM3U x-tvg-url="https://epg.kanya.io/us/guide.xml.gz"
-#EXTINF:-1 tvg-id="a.and.e.br" tvg-name="A&E FHD" tvg-logo="http://1.bp.blogspot.com/-KVAJJtXKXUE/XmQOw0jLTMI/AAAAAAAACRo/GORUzAEatRU7S0MPBE7yXcIRsXTYmwN0QCK4BGAYYCw/s400/A%2526E.png" tvg-type="live" group-title="Todos os canais",001 - A&E FHD
+#EXTINF:-1 tvg-id="a.and.e.br" tvg-name="A&E FHD" tvg-logo="http://1.bp.blogspot.com/-KVAJJtXKXUE/XmQOw0jLTMI/AAAAAAAACRo/GORUzAEatRU7S0MPBE7yXcIRsXTYmwN0QCK4BGAYYCw/s400/A%2526E.png" tvg-type="live" group-title="Todos os canais",A&E FHD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/23156.ts
-#EXTINF:-1 tvg-id="a.and.e.br" tvg-name="A&E FHD H.265" tvg-logo="http://1.bp.blogspot.com/-KVAJJtXKXUE/XmQOw0jLTMI/AAAAAAAACRo/GORUzAEatRU7S0MPBE7yXcIRsXTYmwN0QCK4BGAYYCw/s400/A%2526E.png" tvg-type="live" group-title="Todos os canais",002 - A&E FHD H.265
+#EXTINF:-1 tvg-id="a.and.e.br" tvg-name="A&E FHD H.265" tvg-logo="http://1.bp.blogspot.com/-KVAJJtXKXUE/XmQOw0jLTMI/AAAAAAAACRo/GORUzAEatRU7S0MPBE7yXcIRsXTYmwN0QCK4BGAYYCw/s400/A%2526E.png" tvg-type="live" group-title="Todos os canais",A&E FHD H.265
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/81599.ts
-#EXTINF:-1 tvg-id="a.and.e.br" tvg-name="A&E HD" tvg-logo="http://1.bp.blogspot.com/-KVAJJtXKXUE/XmQOw0jLTMI/AAAAAAAACRo/GORUzAEatRU7S0MPBE7yXcIRsXTYmwN0QCK4BGAYYCw/s400/A%2526E.png" tvg-type="live" group-title="Todos os canais",003 - A&E HD
+#EXTINF:-1 tvg-id="a.and.e.br" tvg-name="A&E HD" tvg-logo="http://1.bp.blogspot.com/-KVAJJtXKXUE/XmQOw0jLTMI/AAAAAAAACRo/GORUzAEatRU7S0MPBE7yXcIRsXTYmwN0QCK4BGAYYCw/s400/A%2526E.png" tvg-type="live" group-title="Todos os canais",A&E HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/23157.ts
-#EXTINF:-1 tvg-id="a.and.e.br" tvg-name="A&E HD ¹" tvg-logo="http://1.bp.blogspot.com/-KVAJJtXKXUE/XmQOw0jLTMI/AAAAAAAACRo/GORUzAEatRU7S0MPBE7yXcIRsXTYmwN0QCK4BGAYYCw/s400/A%2526E.png" tvg-type="live" group-title="Todos os canais",004 - A&E HD ¹
+#EXTINF:-1 tvg-id="a.and.e.br" tvg-name="A&E HD ¹" tvg-logo="http://1.bp.blogspot.com/-KVAJJtXKXUE/XmQOw0jLTMI/AAAAAAAACRo/GORUzAEatRU7S0MPBE7yXcIRsXTYmwN0QCK4BGAYYCw/s400/A%2526E.png" tvg-type="live" group-title="Todos os canais",A&E HD ¹
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/35224.ts
-#EXTINF:-1 tvg-id="" tvg-name="A&E HD ²" tvg-logo="http://1.bp.blogspot.com/-KVAJJtXKXUE/XmQOw0jLTMI/AAAAAAAACRo/GORUzAEatRU7S0MPBE7yXcIRsXTYmwN0QCK4BGAYYCw/s400/A%2526E.png" tvg-type="live" group-title="Todos os canais",005 - A&E HD ²
+#EXTINF:-1 tvg-id="" tvg-name="A&E HD ²" tvg-logo="http://1.bp.blogspot.com/-KVAJJtXKXUE/XmQOw0jLTMI/AAAAAAAACRo/GORUzAEatRU7S0MPBE7yXcIRsXTYmwN0QCK4BGAYYCw/s400/A%2526E.png" tvg-type="live" group-title="Todos os canais",A&E HD ²
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/35225.m3u8
-#EXTINF:-1 tvg-id="AELatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png" tvg-type="live" group-title="Todos os canais",006 - A&E Latin America Brazil (720p)
+#EXTINF:-1 tvg-id="AELatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png" tvg-type="live" group-title="Todos os canais",A&E Latin America Brazil (720p)
 http://79.127.238.228:14551
-#EXTINF:-1 tvg-id="AXN.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-type="live" group-title="Todos os canais",007 - AXN (Brazil) (720p)
+#EXTINF:-1 tvg-id="AXN.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-type="live" group-title="Todos os canais",AXN (Brazil) (720p)
 http://170.83.16.50/AXN/index.m3u8
-#EXTINF:-1 tvg-id="AXNMovies.pt@SD" tvg-logo="https://i.imgur.com/tJQckal.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" tvg-type="live" group-title="Todos os canais",008 - AXN Movies (720p)
+#EXTINF:-1 tvg-id="AXNMovies.pt@SD" tvg-logo="https://i.imgur.com/tJQckal.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" tvg-type="live" group-title="Todos os canais",AXN Movies (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://50.7.120.34:8080/AXN_BLACK/index.m3u8
-#EXTINF:-1 tvg-id="BabyFirst.us@US" tvg-logo="https://i.imgur.com/WxLHBwu.png" tvg-type="live" group-title="Todos os canais",009 - BabyFirst (720p)
+#EXTINF:-1 tvg-id="BabyFirst.us@US" tvg-logo="https://i.imgur.com/WxLHBwu.png" tvg-type="live" group-title="Todos os canais",BabyFirst (720p)
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
-#EXTINF:-1 tvg-id="band.news.br" tvg-name="BAND NEWS FHD" tvg-logo="http://1.bp.blogspot.com/-gKeB31JX8Xo/Xk70NkypJQI/AAAAAAAACDY/WvdRe4gJKEUygQHJTlYRheW18D3S3WGDwCLcBGAsYHQ/s1600/bandnews.png" tvg-type="live" group-title="Todos os canais",010 - BAND NEWS FHD
+#EXTINF:-1 tvg-id="band.news.br" tvg-name="BAND NEWS FHD" tvg-logo="http://1.bp.blogspot.com/-gKeB31JX8Xo/Xk70NkypJQI/AAAAAAAACDY/WvdRe4gJKEUygQHJTlYRheW18D3S3WGDwCLcBGAsYHQ/s1600/bandnews.png" tvg-type="live" group-title="Todos os canais",BAND NEWS FHD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/108367.m3u8
-#EXTINF:-1 tvg-id="band.news.br" tvg-name="BAND NEWS HD" tvg-logo="http://1.bp.blogspot.com/-gKeB31JX8Xo/Xk70NkypJQI/AAAAAAAACDY/WvdRe4gJKEUygQHJTlYRheW18D3S3WGDwCLcBGAsYHQ/s1600/bandnews.png" tvg-type="live" group-title="Todos os canais",011 - BAND NEWS HD
+#EXTINF:-1 tvg-id="band.news.br" tvg-name="BAND NEWS HD" tvg-logo="http://1.bp.blogspot.com/-gKeB31JX8Xo/Xk70NkypJQI/AAAAAAAACDY/WvdRe4gJKEUygQHJTlYRheW18D3S3WGDwCLcBGAsYHQ/s1600/bandnews.png" tvg-type="live" group-title="Todos os canais",BAND NEWS HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/11769.m3u8
-#EXTINF:-1 tvg-id="band.news.br" tvg-name="BAND NEWS HD ²" tvg-logo="http://1.bp.blogspot.com/-gKeB31JX8Xo/Xk70NkypJQI/AAAAAAAACDY/WvdRe4gJKEUygQHJTlYRheW18D3S3WGDwCLcBGAsYHQ/s1600/bandnews.png" tvg-type="live" group-title="Todos os canais",012 - BAND NEWS HD ²
+#EXTINF:-1 tvg-id="band.news.br" tvg-name="BAND NEWS HD ²" tvg-logo="http://1.bp.blogspot.com/-gKeB31JX8Xo/Xk70NkypJQI/AAAAAAAACDY/WvdRe4gJKEUygQHJTlYRheW18D3S3WGDwCLcBGAsYHQ/s1600/bandnews.png" tvg-type="live" group-title="Todos os canais",BAND NEWS HD ²
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/30171.m3u8
-#EXTINF:-1 tvg-id="bandsports.br" tvg-name="BAND SPORTS FHD" tvg-logo="http://1.bp.blogspot.com/-w_-8bx1hzcI/XmUJ5N5F7VI/AAAAAAAACVA/xJhpJpOiCMEJfcx7tucUtNqdLs53IFp-QCK4BGAYYCw/s400/BAND%2BSPORT.png" tvg-type="live" group-title="Todos os canais",013 - BAND SPORTS FHD
+#EXTINF:-1 tvg-id="bandsports.br" tvg-name="BAND SPORTS FHD" tvg-logo="http://1.bp.blogspot.com/-w_-8bx1hzcI/XmUJ5N5F7VI/AAAAAAAACVA/xJhpJpOiCMEJfcx7tucUtNqdLs53IFp-QCK4BGAYYCw/s400/BAND%2BSPORT.png" tvg-type="live" group-title="Todos os canais",BAND SPORTS FHD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8661.m3u8
-#EXTINF:-1 tvg-id="bandsports.br" tvg-name="BAND SPORTS FHD H.265" tvg-logo="http://1.bp.blogspot.com/-w_-8bx1hzcI/XmUJ5N5F7VI/AAAAAAAACVA/xJhpJpOiCMEJfcx7tucUtNqdLs53IFp-QCK4BGAYYCw/s400/BAND%2BSPORT.png" tvg-type="live" group-title="Todos os canais",014 - BAND SPORTS FHD H.265
+#EXTINF:-1 tvg-id="bandsports.br" tvg-name="BAND SPORTS FHD H.265" tvg-logo="http://1.bp.blogspot.com/-w_-8bx1hzcI/XmUJ5N5F7VI/AAAAAAAACVA/xJhpJpOiCMEJfcx7tucUtNqdLs53IFp-QCK4BGAYYCw/s400/BAND%2BSPORT.png" tvg-type="live" group-title="Todos os canais",BAND SPORTS FHD H.265
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/81585.m3u8
-#EXTINF:-1 tvg-id="bandsports.br" tvg-name="BAND SPORTS HD ¹" tvg-logo="http://1.bp.blogspot.com/-w_-8bx1hzcI/XmUJ5N5F7VI/AAAAAAAACVA/xJhpJpOiCMEJfcx7tucUtNqdLs53IFp-QCK4BGAYYCw/s400/BAND%2BSPORT.png" tvg-type="live" group-title="Todos os canais",015 - BAND SPORTS HD ¹
+#EXTINF:-1 tvg-id="bandsports.br" tvg-name="BAND SPORTS HD ¹" tvg-logo="http://1.bp.blogspot.com/-w_-8bx1hzcI/XmUJ5N5F7VI/AAAAAAAACVA/xJhpJpOiCMEJfcx7tucUtNqdLs53IFp-QCK4BGAYYCw/s400/BAND%2BSPORT.png" tvg-type="live" group-title="Todos os canais",BAND SPORTS HD ¹
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/30064.ts
-#EXTINF:-1 tvg-id="canal.brasil.br" tvg-name="CANAL BRASIL FHD" tvg-logo="http://vignette.wikia.nocookie.net/tvpediabrasil/images/c/c0/Canalbrasil.jpg/revision/latest?cb=20171106204353&path-prefix=pt-br" tvg-type="live" group-title="Todos os canais",016 - CANAL BRASIL FHD
+#EXTINF:-1 tvg-id="canal.brasil.br" tvg-name="CANAL BRASIL FHD" tvg-logo="http://vignette.wikia.nocookie.net/tvpediabrasil/images/c/c0/Canalbrasil.jpg/revision/latest?cb=20171106204353&path-prefix=pt-br" tvg-type="live" group-title="Todos os canais",CANAL BRASIL FHD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8691.m3u8
-#EXTINF:-1 tvg-id="canal.brasil.br" tvg-name="CANAL BRASIL HD" tvg-logo="http://vignette.wikia.nocookie.net/tvpediabrasil/images/c/c0/Canalbrasil.jpg/revision/latest?cb=20171106204353&path-prefix=pt-br" tvg-type="live" group-title="Todos os canais",017 - CANAL BRASIL HD
+#EXTINF:-1 tvg-id="canal.brasil.br" tvg-name="CANAL BRASIL HD" tvg-logo="http://vignette.wikia.nocookie.net/tvpediabrasil/images/c/c0/Canalbrasil.jpg/revision/latest?cb=20171106204353&path-prefix=pt-br" tvg-type="live" group-title="Todos os canais",CANAL BRASIL HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8692.m3u8
-#EXTINF:-1 tvg-id="canal.brasil.br" tvg-name="CANAL BRASIL HD ²" tvg-logo="http://vignette.wikia.nocookie.net/tvpediabrasil/images/c/c0/Canalbrasil.jpg/revision/latest?cb=20171106204353&path-prefix=pt-br" tvg-type="live" group-title="Todos os canais",018 - CANAL BRASIL HD ²
+#EXTINF:-1 tvg-id="canal.brasil.br" tvg-name="CANAL BRASIL HD ²" tvg-logo="http://vignette.wikia.nocookie.net/tvpediabrasil/images/c/c0/Canalbrasil.jpg/revision/latest?cb=20171106204353&path-prefix=pt-br" tvg-type="live" group-title="Todos os canais",CANAL BRASIL HD ²
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/35231.ts
-#EXTINF:-1 tvg-id="CanalFutura.br@SD" tvg-logo="https://i.imgur.com/LgynEBC.png" tvg-type="live" group-title="Todos os canais",019 - Canal Futura (720p)
+#EXTINF:-1 tvg-id="CanalFutura.br@SD" tvg-logo="https://i.imgur.com/LgynEBC.png" tvg-type="live" group-title="Todos os canais",Canal Futura (720p)
 http://170.83.16.50/FUTURA/index.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-type="live" group-title="Todos os canais",020 - Cartoon Network Latin America Brazil
+#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-type="live" group-title="Todos os canais",Cartoon Network Latin America Brazil
 https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="cartoonito.br" tvg-name="CARTOONITO HD" tvg-logo="http://1.bp.blogspot.com/-n17CiRTaCyE/Xk70Nj_rjpI/AAAAAAAACDc/TsDf_fpQBlosivwrkLjoygIHYogbaV70ACLcBGAsYHQ/s1600/boomerang.png" tvg-type="live" group-title="Todos os canais",021 - CARTOONITO HD
+#EXTINF:-1 tvg-id="cartoonito.br" tvg-name="CARTOONITO HD" tvg-logo="http://1.bp.blogspot.com/-n17CiRTaCyE/Xk70Nj_rjpI/AAAAAAAACDc/TsDf_fpQBlosivwrkLjoygIHYogbaV70ACLcBGAsYHQ/s1600/boomerang.png" tvg-type="live" group-title="Todos os canais",CARTOONITO HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8688.ts
-#EXTINF:-1 tvg-id="cinemax.br" tvg-name="CINEMAX" tvg-logo="http://2.bp.blogspot.com/-Pv-Nhnad2FE/XmQd6C0TObI/AAAAAAAACS8/bIFwGCAlgyQPppDIppaHqzF4js5Z4F4aQCK4BGAYYCw/s400/CINEMAX.png" tvg-type="live" group-title="Todos os canais",022 - CINEMAX
+#EXTINF:-1 tvg-id="cinemax.br" tvg-name="CINEMAX" tvg-logo="http://2.bp.blogspot.com/-Pv-Nhnad2FE/XmQd6C0TObI/AAAAAAAACS8/bIFwGCAlgyQPppDIppaHqzF4js5Z4F4aQCK4BGAYYCw/s400/CINEMAX.png" tvg-type="live" group-title="Todos os canais",CINEMAX
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/13505.m3u8
-#EXTINF:-1 tvg-id="cinemax.br" tvg-name="CINEMAX FHD H.265" tvg-logo="http://2.bp.blogspot.com/-Pv-Nhnad2FE/XmQd6C0TObI/AAAAAAAACS8/bIFwGCAlgyQPppDIppaHqzF4js5Z4F4aQCK4BGAYYCw/s400/CINEMAX.png" tvg-type="live" group-title="Todos os canais",023 - CINEMAX FHD H.265
+#EXTINF:-1 tvg-id="cinemax.br" tvg-name="CINEMAX FHD H.265" tvg-logo="http://2.bp.blogspot.com/-Pv-Nhnad2FE/XmQd6C0TObI/AAAAAAAACS8/bIFwGCAlgyQPppDIppaHqzF4js5Z4F4aQCK4BGAYYCw/s400/CINEMAX.png" tvg-type="live" group-title="Todos os canais",CINEMAX FHD H.265
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/107978.m3u8
-#EXTINF:-1 tvg-id="cinemax.br" tvg-name="CINEMAX HD" tvg-logo="http://2.bp.blogspot.com/-Pv-Nhnad2FE/XmQd6C0TObI/AAAAAAAACS8/bIFwGCAlgyQPppDIppaHqzF4js5Z4F4aQCK4BGAYYCw/s400/CINEMAX.png" tvg-type="live" group-title="Todos os canais",024 - CINEMAX HD
+#EXTINF:-1 tvg-id="cinemax.br" tvg-name="CINEMAX HD" tvg-logo="http://2.bp.blogspot.com/-Pv-Nhnad2FE/XmQd6C0TObI/AAAAAAAACS8/bIFwGCAlgyQPppDIppaHqzF4js5Z4F4aQCK4BGAYYCw/s400/CINEMAX.png" tvg-type="live" group-title="Todos os canais",CINEMAX HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8709.m3u8
-#EXTINF:-1 tvg-id="cinemax.br" tvg-name="CINEMAX HD ¹" tvg-logo="http://2.bp.blogspot.com/-Pv-Nhnad2FE/XmQd6C0TObI/AAAAAAAACS8/bIFwGCAlgyQPppDIppaHqzF4js5Z4F4aQCK4BGAYYCw/s400/CINEMAX.png" tvg-type="live" group-title="Todos os canais",025 - CINEMAX HD ¹
+#EXTINF:-1 tvg-id="cinemax.br" tvg-name="CINEMAX HD ¹" tvg-logo="http://2.bp.blogspot.com/-Pv-Nhnad2FE/XmQd6C0TObI/AAAAAAAACS8/bIFwGCAlgyQPppDIppaHqzF4js5Z4F4aQCK4BGAYYCw/s400/CINEMAX.png" tvg-type="live" group-title="Todos os canais",CINEMAX HD ¹
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/35232.m3u8
-#EXTINF:-1 tvg-id="cinemax.br" tvg-name="CINEMAX HD ²" tvg-logo="http://2.bp.blogspot.com/-Pv-Nhnad2FE/XmQd6C0TObI/AAAAAAAACS8/bIFwGCAlgyQPppDIppaHqzF4js5Z4F4aQCK4BGAYYCw/s400/CINEMAX.png" tvg-type="live" group-title="Todos os canais",026 - CINEMAX HD ²
+#EXTINF:-1 tvg-id="cinemax.br" tvg-name="CINEMAX HD ²" tvg-logo="http://2.bp.blogspot.com/-Pv-Nhnad2FE/XmQd6C0TObI/AAAAAAAACS8/bIFwGCAlgyQPppDIppaHqzF4js5Z4F4aQCK4BGAYYCw/s400/CINEMAX.png" tvg-type="live" group-title="Todos os canais",CINEMAX HD ²
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/35233.m3u8
-#EXTINF:-1 tvg-id="CNNBrasil.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/CNN_Brasil.svg/960px-CNN_Brasil.svg.png" tvg-type="live" group-title="Todos os canais",027 - CNN Brasil (1080p)
+#EXTINF:-1 tvg-id="CNNBrasil.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/CNN_Brasil.svg/960px-CNN_Brasil.svg.png" tvg-type="live" group-title="Todos os canais",CNN Brasil (1080p)
 https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8
-#EXTINF:-1 tvg-id="cnn.brasil.br" tvg-name="CNN BRASIL HD ¹" tvg-logo="http://acstatic.co/logos/canais/cnn.png" tvg-type="live" group-title="Todos os canais",028 - CNN BRASIL HD ¹
+#EXTINF:-1 tvg-id="cnn.brasil.br" tvg-name="CNN BRASIL HD ¹" tvg-logo="http://acstatic.co/logos/canais/cnn.png" tvg-type="live" group-title="Todos os canais",CNN BRASIL HD ¹
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/30166.m3u8
-#EXTINF:-1 tvg-id="cnn.brasil.br" tvg-name="CNN BRASIL HD ²" tvg-logo="http://acstatic.co/logos/canais/cnn.png" tvg-type="live" group-title="Todos os canais",029 - CNN BRASIL HD ²
+#EXTINF:-1 tvg-id="cnn.brasil.br" tvg-name="CNN BRASIL HD ²" tvg-logo="http://acstatic.co/logos/canais/cnn.png" tvg-type="live" group-title="Todos os canais",CNN BRASIL HD ²
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/30167.m3u8
-#EXTINF:-1 tvg-id="combate.br" tvg-name="COMBATE" tvg-logo="http://1.bp.blogspot.com/-ya115tslPUU/Xk70OyJbtYI/AAAAAAAACDs/dp5hFTRJ54cf0cv0c855d-MKSr5ov_-xgCLcBGAsYHQ/s1600/combate.png" tvg-type="live" group-title="Todos os canais",030 - COMBATE
+#EXTINF:-1 tvg-id="combate.br" tvg-name="COMBATE" tvg-logo="http://1.bp.blogspot.com/-ya115tslPUU/Xk70OyJbtYI/AAAAAAAACDs/dp5hFTRJ54cf0cv0c855d-MKSr5ov_-xgCLcBGAsYHQ/s1600/combate.png" tvg-type="live" group-title="Todos os canais",COMBATE
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/13506.m3u8
-#EXTINF:-1 tvg-id="combate.br" tvg-name="COMBATE FHD" tvg-logo="http://1.bp.blogspot.com/-ya115tslPUU/Xk70OyJbtYI/AAAAAAAACDs/dp5hFTRJ54cf0cv0c855d-MKSr5ov_-xgCLcBGAsYHQ/s1600/combate.png" tvg-type="live" group-title="Todos os canais",031 - COMBATE FHD
+#EXTINF:-1 tvg-id="combate.br" tvg-name="COMBATE FHD" tvg-logo="http://1.bp.blogspot.com/-ya115tslPUU/Xk70OyJbtYI/AAAAAAAACDs/dp5hFTRJ54cf0cv0c855d-MKSr5ov_-xgCLcBGAsYHQ/s1600/combate.png" tvg-type="live" group-title="Todos os canais",COMBATE FHD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8714.m3u8
-#EXTINF:-1 tvg-id="combate.br" tvg-name="COMBATE HD" tvg-logo="http://1.bp.blogspot.com/-ya115tslPUU/Xk70OyJbtYI/AAAAAAAACDs/dp5hFTRJ54cf0cv0c855d-MKSr5ov_-xgCLcBGAsYHQ/s1600/combate.png" tvg-type="live" group-title="Todos os canais",032 - COMBATE HD
+#EXTINF:-1 tvg-id="combate.br" tvg-name="COMBATE HD" tvg-logo="http://1.bp.blogspot.com/-ya115tslPUU/Xk70OyJbtYI/AAAAAAAACDs/dp5hFTRJ54cf0cv0c855d-MKSr5ov_-xgCLcBGAsYHQ/s1600/combate.png" tvg-type="live" group-title="Todos os canais",COMBATE HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8716.m3u8
-#EXTINF:-1 tvg-id="combate.br" tvg-name="COMBATE HD ¹" tvg-logo="http://1.bp.blogspot.com/-ya115tslPUU/Xk70OyJbtYI/AAAAAAAACDs/dp5hFTRJ54cf0cv0c855d-MKSr5ov_-xgCLcBGAsYHQ/s1600/combate.png" tvg-type="live" group-title="Todos os canais",033 - COMBATE HD ¹
+#EXTINF:-1 tvg-id="combate.br" tvg-name="COMBATE HD ¹" tvg-logo="http://1.bp.blogspot.com/-ya115tslPUU/Xk70OyJbtYI/AAAAAAAACDs/dp5hFTRJ54cf0cv0c855d-MKSr5ov_-xgCLcBGAsYHQ/s1600/combate.png" tvg-type="live" group-title="Todos os canais",COMBATE HD ¹
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/30066.m3u8
-#EXTINF:-1 tvg-id="combate.br" tvg-name="COMBATE HD ²" tvg-logo="http://1.bp.blogspot.com/-ya115tslPUU/Xk70OyJbtYI/AAAAAAAACDs/dp5hFTRJ54cf0cv0c855d-MKSr5ov_-xgCLcBGAsYHQ/s1600/combate.png" tvg-type="live" group-title="Todos os canais",034 - COMBATE HD ²
+#EXTINF:-1 tvg-id="combate.br" tvg-name="COMBATE HD ²" tvg-logo="http://1.bp.blogspot.com/-ya115tslPUU/Xk70OyJbtYI/AAAAAAAACDs/dp5hFTRJ54cf0cv0c855d-MKSr5ov_-xgCLcBGAsYHQ/s1600/combate.png" tvg-type="live" group-title="Todos os canais",COMBATE HD ²
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/30067.m3u8
-#EXTINF:-1 tvg-id="discovery.kids.br" tvg-name="DISCOVERY KIDS HD ¹" tvg-logo="http://1.bp.blogspot.com/-2AIyN1vVYJ4/Xk70P2tZPSI/AAAAAAAACD4/dB9uQ47TzcAMEu4qJU-lYcaBoscJWYKhgCLcBGAsYHQ/s1600/discoverykids.png" tvg-type="live" group-title="Todos os canais",035 - DISCOVERY KIDS HD ¹
+#EXTINF:-1 tvg-id="discovery.kids.br" tvg-name="DISCOVERY KIDS HD ¹" tvg-logo="http://1.bp.blogspot.com/-2AIyN1vVYJ4/Xk70P2tZPSI/AAAAAAAACD4/dB9uQ47TzcAMEu4qJU-lYcaBoscJWYKhgCLcBGAsYHQ/s1600/discoverykids.png" tvg-type="live" group-title="Todos os canais",DISCOVERY KIDS HD ¹
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/38017.m3u8
-#EXTINF:-1 tvg-id="tlc.br" tvg-name="DISCOVERY TLC" tvg-logo="http://4.bp.blogspot.com/-pkhwk3sCDcA/XmRPXw6eTII/AAAAAAAACUY/m7bS_xJ-4w0Glc2R7wVro-mxpLtsXhz8QCK4BGAYYCw/s400/TLC.png" tvg-type="live" group-title="Todos os canais",036 - DISCOVERY TLC
+#EXTINF:-1 tvg-id="tlc.br" tvg-name="DISCOVERY TLC" tvg-logo="http://4.bp.blogspot.com/-pkhwk3sCDcA/XmRPXw6eTII/AAAAAAAACUY/m7bS_xJ-4w0Glc2R7wVro-mxpLtsXhz8QCK4BGAYYCw/s400/TLC.png" tvg-type="live" group-title="Todos os canais",DISCOVERY TLC
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/13511.m3u8
-#EXTINF:-1 tvg-id="e.br" tvg-name="E! HD" tvg-logo="http://3.bp.blogspot.com/-p11362iIZW8/XmP736_KsGI/AAAAAAAACPk/ViHbgXo2BDkd_p85Qs4rWKx-nUei_z5tQCK4BGAYYCw/s400/E.png" tvg-type="live" group-title="Todos os canais",037 - E! HD
+#EXTINF:-1 tvg-id="e.br" tvg-name="E! HD" tvg-logo="http://3.bp.blogspot.com/-p11362iIZW8/XmP736_KsGI/AAAAAAAACPk/ViHbgXo2BDkd_p85Qs4rWKx-nUei_z5tQCK4BGAYYCw/s400/E.png" tvg-type="live" group-title="Todos os canais",E! HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8783.ts
-#EXTINF:-1 tvg-id="ESPN.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-type="live" group-title="Todos os canais",038 - ESPN (Brazil) (1080p)
+#EXTINF:-1 tvg-id="ESPN.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-type="live" group-title="Todos os canais",ESPN (Brazil) (1080p)
 http://181.78.197.59:8000/play/a07z/index.m3u8
-#EXTINF:-1 tvg-id="espn.2.br" tvg-name="ESPN 2 HD ¹" tvg-logo="http://4.bp.blogspot.com/-QEKZP5wwMMk/XmUOLIjM24I/AAAAAAAACVk/vYZXgfpe2V8F0hGEdRxhsJ6RACB0jei_gCK4BGAYYCw/s400/ESPN%2B2.png" tvg-type="live" group-title="Todos os canais",039 - ESPN 2 HD ¹
+#EXTINF:-1 tvg-id="espn.2.br" tvg-name="ESPN 2 HD ¹" tvg-logo="http://4.bp.blogspot.com/-QEKZP5wwMMk/XmUOLIjM24I/AAAAAAAACVk/vYZXgfpe2V8F0hGEdRxhsJ6RACB0jei_gCK4BGAYYCw/s400/ESPN%2B2.png" tvg-type="live" group-title="Todos os canais",ESPN 2 HD ¹
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/30072.ts
-#EXTINF:-1 tvg-id="espn.3.br" tvg-name="ESPN 3" tvg-logo="http://cdn.mitvstatic.com/channels/gt_espn-3_m.png" tvg-type="live" group-title="Todos os canais",040 - ESPN 3
+#EXTINF:-1 tvg-id="espn.3.br" tvg-name="ESPN 3" tvg-logo="http://cdn.mitvstatic.com/channels/gt_espn-3_m.png" tvg-type="live" group-title="Todos os canais",ESPN 3
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/13520.m3u8
-#EXTINF:-1 tvg-id="espn.3.br" tvg-name="ESPN 3 FHD H.265" tvg-logo="http://cdn.mitvstatic.com/channels/gt_espn-3_m.png" tvg-type="live" group-title="Todos os canais",041 - ESPN 3 FHD H.265
+#EXTINF:-1 tvg-id="espn.3.br" tvg-name="ESPN 3 FHD H.265" tvg-logo="http://cdn.mitvstatic.com/channels/gt_espn-3_m.png" tvg-type="live" group-title="Todos os canais",ESPN 3 FHD H.265
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/81588.m3u8
-#EXTINF:-1 tvg-id="ESPN4.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" tvg-type="live" group-title="Todos os canais",042 - ESPN 4 (Brazil) (1080p)
+#EXTINF:-1 tvg-id="ESPN4.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" tvg-type="live" group-title="Todos os canais",ESPN 4 (Brazil) (1080p)
 http://181.78.197.59:8000/play/a07n/index.m3u8
-#EXTINF:-1 tvg-id="espn.4.br" tvg-name="ESPN 4 HD" tvg-logo="http://i.postimg.cc/MZvgnrHS/espn4.png" tvg-type="live" group-title="Todos os canais",043 - ESPN 4 HD
+#EXTINF:-1 tvg-id="espn.4.br" tvg-name="ESPN 4 HD" tvg-logo="http://i.postimg.cc/MZvgnrHS/espn4.png" tvg-type="live" group-title="Todos os canais",ESPN 4 HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/20947.m3u8
-#EXTINF:-1 tvg-id="espn.4.br" tvg-name="ESPN 4 HD ¹" tvg-logo="http://i.postimg.cc/MZvgnrHS/espn4.png" tvg-type="live" group-title="Todos os canais",044 - ESPN 4 HD ¹
+#EXTINF:-1 tvg-id="espn.4.br" tvg-name="ESPN 4 HD ¹" tvg-logo="http://i.postimg.cc/MZvgnrHS/espn4.png" tvg-type="live" group-title="Todos os canais",ESPN 4 HD ¹
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/30083.m3u8
-#EXTINF:-1 tvg-id="espn.5.br" tvg-name="ESPN 5 FHD" tvg-logo="http://i.ibb.co/3d2q3VR/espn5.png" tvg-type="live" group-title="Todos os canais",045 - ESPN 5 FHD
+#EXTINF:-1 tvg-id="espn.5.br" tvg-name="ESPN 5 FHD" tvg-logo="http://i.ibb.co/3d2q3VR/espn5.png" tvg-type="live" group-title="Todos os canais",ESPN 5 FHD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8826.m3u8
-#EXTINF:-1 tvg-id="espn.br" tvg-name="ESPN HD ¹" tvg-logo="http://1.bp.blogspot.com/-6WHUXIszhSo/Xk70ThUHf7I/AAAAAAAACEg/SiQTddgay9gyeGmfwBsvm57Fd4glh4wfgCLcBGAsYHQ/s1600/espn.png" tvg-type="live" group-title="Todos os canais",046 - ESPN HD ¹
+#EXTINF:-1 tvg-id="espn.br" tvg-name="ESPN HD ¹" tvg-logo="http://1.bp.blogspot.com/-6WHUXIszhSo/Xk70ThUHf7I/AAAAAAAACEg/SiQTddgay9gyeGmfwBsvm57Fd4glh4wfgCLcBGAsYHQ/s1600/espn.png" tvg-type="live" group-title="Todos os canais",ESPN HD ¹
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/598917.ts
-#EXTINF:-1 tvg-id="Eurochannel.uk@SD" tvg-logo="https://i.imgur.com/yXAtmI6.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" tvg-type="live" group-title="Todos os canais",047 - Eurochannel
+#EXTINF:-1 tvg-id="Eurochannel.uk@SD" tvg-logo="https://i.imgur.com/yXAtmI6.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" tvg-type="live" group-title="Todos os canais",Eurochannel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://45.186.240.164:9000/stream/54/index.m3u8
-#EXTINF:-1 tvg-id="globo.news.br" tvg-name="GLOBO NEWS" tvg-logo="http://1.bp.blogspot.com/-JElazdWUyUo/Xk70WwgDZCI/AAAAAAAACFE/Fj8OKkbTSp03ONDEPgW9PzMlDWSmMx52QCLcBGAsYHQ/s1600/globonews.png" tvg-type="live" group-title="Todos os canais",048 - GLOBO NEWS
+#EXTINF:-1 tvg-id="globo.news.br" tvg-name="GLOBO NEWS" tvg-logo="http://1.bp.blogspot.com/-JElazdWUyUo/Xk70WwgDZCI/AAAAAAAACFE/Fj8OKkbTSp03ONDEPgW9PzMlDWSmMx52QCLcBGAsYHQ/s1600/globonews.png" tvg-type="live" group-title="Todos os canais",GLOBO NEWS
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/13523.m3u8
-#EXTINF:-1 tvg-id="globo.news.br" tvg-name="GLOBO NEWS FHD" tvg-logo="http://1.bp.blogspot.com/-JElazdWUyUo/Xk70WwgDZCI/AAAAAAAACFE/Fj8OKkbTSp03ONDEPgW9PzMlDWSmMx52QCLcBGAsYHQ/s1600/globonews.png" tvg-type="live" group-title="Todos os canais",049 - GLOBO NEWS FHD
+#EXTINF:-1 tvg-id="globo.news.br" tvg-name="GLOBO NEWS FHD" tvg-logo="http://1.bp.blogspot.com/-JElazdWUyUo/Xk70WwgDZCI/AAAAAAAACFE/Fj8OKkbTSp03ONDEPgW9PzMlDWSmMx52QCLcBGAsYHQ/s1600/globonews.png" tvg-type="live" group-title="Todos os canais",GLOBO NEWS FHD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8853.m3u8
-#EXTINF:-1 tvg-id="globo.news.br" tvg-name="GLOBO NEWS FHD H.265" tvg-logo="http://1.bp.blogspot.com/-JElazdWUyUo/Xk70WwgDZCI/AAAAAAAACFE/Fj8OKkbTSp03ONDEPgW9PzMlDWSmMx52QCLcBGAsYHQ/s1600/globonews.png" tvg-type="live" group-title="Todos os canais",050 - GLOBO NEWS FHD H.265
+#EXTINF:-1 tvg-id="globo.news.br" tvg-name="GLOBO NEWS FHD H.265" tvg-logo="http://1.bp.blogspot.com/-JElazdWUyUo/Xk70WwgDZCI/AAAAAAAACFE/Fj8OKkbTSp03ONDEPgW9PzMlDWSmMx52QCLcBGAsYHQ/s1600/globonews.png" tvg-type="live" group-title="Todos os canais",GLOBO NEWS FHD H.265
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/81598.m3u8
-#EXTINF:-1 tvg-id="globo.news.br" tvg-name="GLOBO NEWS HD" tvg-logo="http://1.bp.blogspot.com/-JElazdWUyUo/Xk70WwgDZCI/AAAAAAAACFE/Fj8OKkbTSp03ONDEPgW9PzMlDWSmMx52QCLcBGAsYHQ/s1600/globonews.png" tvg-type="live" group-title="Todos os canais",051 - GLOBO NEWS HD
+#EXTINF:-1 tvg-id="globo.news.br" tvg-name="GLOBO NEWS HD" tvg-logo="http://1.bp.blogspot.com/-JElazdWUyUo/Xk70WwgDZCI/AAAAAAAACFE/Fj8OKkbTSp03ONDEPgW9PzMlDWSmMx52QCLcBGAsYHQ/s1600/globonews.png" tvg-type="live" group-title="Todos os canais",GLOBO NEWS HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8854.m3u8
-#EXTINF:-1 tvg-id="globo.news.br" tvg-name="GLOBO NEWS HD ²" tvg-logo="http://1.bp.blogspot.com/-JElazdWUyUo/Xk70WwgDZCI/AAAAAAAACFE/Fj8OKkbTSp03ONDEPgW9PzMlDWSmMx52QCLcBGAsYHQ/s1600/globonews.png" tvg-type="live" group-title="Todos os canais",052 - GLOBO NEWS HD ²
+#EXTINF:-1 tvg-id="globo.news.br" tvg-name="GLOBO NEWS HD ²" tvg-logo="http://1.bp.blogspot.com/-JElazdWUyUo/Xk70WwgDZCI/AAAAAAAACFE/Fj8OKkbTSp03ONDEPgW9PzMlDWSmMx52QCLcBGAsYHQ/s1600/globonews.png" tvg-type="live" group-title="Todos os canais",GLOBO NEWS HD ²
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/30169.m3u8
-#EXTINF:-1 tvg-id="GloboNews.br@SD" tvg-logo="https://i.imgur.com/3yZyaCm.png" tvg-type="live" group-title="Todos os canais",053 - GloboNews (1080p)
+#EXTINF:-1 tvg-id="GloboNews.br@SD" tvg-logo="https://i.imgur.com/3yZyaCm.png" tvg-type="live" group-title="Todos os canais",GloboNews (1080p)
 http://79.127.238.228:14093
-#EXTINF:-1 tvg-id="gloobinho.br" tvg-name="GLOOBINHO HD" tvg-logo="http://im.pkweb.ca:80/images/918911a351d5b29b741b68282ba16536.png" tvg-type="live" group-title="Todos os canais",054 - GLOOBINHO HD
+#EXTINF:-1 tvg-id="gloobinho.br" tvg-name="GLOOBINHO HD" tvg-logo="http://im.pkweb.ca:80/images/918911a351d5b29b741b68282ba16536.png" tvg-type="live" group-title="Todos os canais",GLOOBINHO HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/69037.m3u8
-#EXTINF:-1 tvg-id="hbo2.br" tvg-name="HBO 2 FHD" tvg-logo="http://1.bp.blogspot.com/-lDifYsJ1bkU/Xk70YgIlO9I/AAAAAAAACFY/H1zNEDSJMCwy4RC_c_8ol0eGstwkb4R7gCLcBGAsYHQ/s1600/hbo2.png" tvg-type="live" group-title="Todos os canais",055 - HBO 2 FHD
+#EXTINF:-1 tvg-id="hbo2.br" tvg-name="HBO 2 FHD" tvg-logo="http://1.bp.blogspot.com/-lDifYsJ1bkU/Xk70YgIlO9I/AAAAAAAACFY/H1zNEDSJMCwy4RC_c_8ol0eGstwkb4R7gCLcBGAsYHQ/s1600/hbo2.png" tvg-type="live" group-title="Todos os canais",HBO 2 FHD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8897.m3u8
-#EXTINF:-1 tvg-id="hbo2.br" tvg-name="HBO 2 HD" tvg-logo="http://1.bp.blogspot.com/-lDifYsJ1bkU/Xk70YgIlO9I/AAAAAAAACFY/H1zNEDSJMCwy4RC_c_8ol0eGstwkb4R7gCLcBGAsYHQ/s1600/hbo2.png" tvg-type="live" group-title="Todos os canais",056 - HBO 2 HD
+#EXTINF:-1 tvg-id="hbo2.br" tvg-name="HBO 2 HD" tvg-logo="http://1.bp.blogspot.com/-lDifYsJ1bkU/Xk70YgIlO9I/AAAAAAAACFY/H1zNEDSJMCwy4RC_c_8ol0eGstwkb4R7gCLcBGAsYHQ/s1600/hbo2.png" tvg-type="live" group-title="Todos os canais",HBO 2 HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8898.m3u8
-#EXTINF:-1 tvg-id="hbo2.br" tvg-name="HBO 2 HD ²" tvg-logo="http://1.bp.blogspot.com/-lDifYsJ1bkU/Xk70YgIlO9I/AAAAAAAACFY/H1zNEDSJMCwy4RC_c_8ol0eGstwkb4R7gCLcBGAsYHQ/s1600/hbo2.png" tvg-type="live" group-title="Todos os canais",057 - HBO 2 HD ²
+#EXTINF:-1 tvg-id="hbo2.br" tvg-name="HBO 2 HD ²" tvg-logo="http://1.bp.blogspot.com/-lDifYsJ1bkU/Xk70YgIlO9I/AAAAAAAACFY/H1zNEDSJMCwy4RC_c_8ol0eGstwkb4R7gCLcBGAsYHQ/s1600/hbo2.png" tvg-type="live" group-title="Todos os canais",HBO 2 HD ²
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/93899.m3u8
-#EXTINF:-1 tvg-id="hbo.family.br" tvg-name="HBO FAMILY FHD" tvg-logo="http://3.bp.blogspot.com/-aGkAuFCyafk/Xk8yLrRrrOI/AAAAAAAACJs/i7YTgH5c8WonAcJEje8dgmN1qTB7LOZKwCK4BGAYYCw/s400/HBO%2BFAMILY.png" tvg-type="live" group-title="Todos os canais",058 - HBO FAMILY FHD
+#EXTINF:-1 tvg-id="hbo.family.br" tvg-name="HBO FAMILY FHD" tvg-logo="http://3.bp.blogspot.com/-aGkAuFCyafk/Xk8yLrRrrOI/AAAAAAAACJs/i7YTgH5c8WonAcJEje8dgmN1qTB7LOZKwCK4BGAYYCw/s400/HBO%2BFAMILY.png" tvg-type="live" group-title="Todos os canais",HBO FAMILY FHD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8901.m3u8
-#EXTINF:-1 tvg-id="hbo.family.br" tvg-name="HBO FAMILY FHD H.265" tvg-logo="http://3.bp.blogspot.com/-aGkAuFCyafk/Xk8yLrRrrOI/AAAAAAAACJs/i7YTgH5c8WonAcJEje8dgmN1qTB7LOZKwCK4BGAYYCw/s400/HBO%2BFAMILY.png" tvg-type="live" group-title="Todos os canais",059 - HBO FAMILY FHD H.265
+#EXTINF:-1 tvg-id="hbo.family.br" tvg-name="HBO FAMILY FHD H.265" tvg-logo="http://3.bp.blogspot.com/-aGkAuFCyafk/Xk8yLrRrrOI/AAAAAAAACJs/i7YTgH5c8WonAcJEje8dgmN1qTB7LOZKwCK4BGAYYCw/s400/HBO%2BFAMILY.png" tvg-type="live" group-title="Todos os canais",HBO FAMILY FHD H.265
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/94383.m3u8
-#EXTINF:-1 tvg-id="hbo.family.br" tvg-name="HBO FAMILY HD" tvg-logo="http://3.bp.blogspot.com/-aGkAuFCyafk/Xk8yLrRrrOI/AAAAAAAACJs/i7YTgH5c8WonAcJEje8dgmN1qTB7LOZKwCK4BGAYYCw/s400/HBO%2BFAMILY.png" tvg-type="live" group-title="Todos os canais",060 - HBO FAMILY HD
+#EXTINF:-1 tvg-id="hbo.family.br" tvg-name="HBO FAMILY HD" tvg-logo="http://3.bp.blogspot.com/-aGkAuFCyafk/Xk8yLrRrrOI/AAAAAAAACJs/i7YTgH5c8WonAcJEje8dgmN1qTB7LOZKwCK4BGAYYCw/s400/HBO%2BFAMILY.png" tvg-type="live" group-title="Todos os canais",HBO FAMILY HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8900.m3u8
-#EXTINF:-1 tvg-id="hbo.family.br" tvg-name="HBO FAMILY HD ²" tvg-logo="http://3.bp.blogspot.com/-aGkAuFCyafk/Xk8yLrRrrOI/AAAAAAAACJs/i7YTgH5c8WonAcJEje8dgmN1qTB7LOZKwCK4BGAYYCw/s400/HBO%2BFAMILY.png" tvg-type="live" group-title="Todos os canais",061 - HBO FAMILY HD ²
+#EXTINF:-1 tvg-id="hbo.family.br" tvg-name="HBO FAMILY HD ²" tvg-logo="http://3.bp.blogspot.com/-aGkAuFCyafk/Xk8yLrRrrOI/AAAAAAAACJs/i7YTgH5c8WonAcJEje8dgmN1qTB7LOZKwCK4BGAYYCw/s400/HBO%2BFAMILY.png" tvg-type="live" group-title="Todos os canais",HBO FAMILY HD ²
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/31861.m3u8
-#EXTINF:-1 tvg-id="hbo.br" tvg-name="HBO FHD" tvg-logo="http://1.bp.blogspot.com/-KUhkg79gvtE/Xk70Ycy0l6I/AAAAAAAACFU/FSdt9HsRs98gkzltg-oGA049omcb1KWlQCLcBGAsYHQ/s1600/hbo.png" tvg-type="live" group-title="Todos os canais",062 - HBO FHD
+#EXTINF:-1 tvg-id="hbo.br" tvg-name="HBO FHD" tvg-logo="http://1.bp.blogspot.com/-KUhkg79gvtE/Xk70Ycy0l6I/AAAAAAAACFU/FSdt9HsRs98gkzltg-oGA049omcb1KWlQCLcBGAsYHQ/s1600/hbo.png" tvg-type="live" group-title="Todos os canais",HBO FHD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8902.m3u8
-#EXTINF:-1 tvg-id="hbo.br" tvg-name="HBO FHD H.265" tvg-logo="http://1.bp.blogspot.com/-KUhkg79gvtE/Xk70Ycy0l6I/AAAAAAAACFU/FSdt9HsRs98gkzltg-oGA049omcb1KWlQCLcBGAsYHQ/s1600/hbo.png" tvg-type="live" group-title="Todos os canais",063 - HBO FHD H.265
+#EXTINF:-1 tvg-id="hbo.br" tvg-name="HBO FHD H.265" tvg-logo="http://1.bp.blogspot.com/-KUhkg79gvtE/Xk70Ycy0l6I/AAAAAAAACFU/FSdt9HsRs98gkzltg-oGA049omcb1KWlQCLcBGAsYHQ/s1600/hbo.png" tvg-type="live" group-title="Todos os canais",HBO FHD H.265
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/94381.m3u8
-#EXTINF:-1 tvg-id="hbo.br" tvg-name="HBO HD" tvg-logo="http://1.bp.blogspot.com/-KUhkg79gvtE/Xk70Ycy0l6I/AAAAAAAACFU/FSdt9HsRs98gkzltg-oGA049omcb1KWlQCLcBGAsYHQ/s1600/hbo.png" tvg-type="live" group-title="Todos os canais",064 - HBO HD
+#EXTINF:-1 tvg-id="hbo.br" tvg-name="HBO HD" tvg-logo="http://1.bp.blogspot.com/-KUhkg79gvtE/Xk70Ycy0l6I/AAAAAAAACFU/FSdt9HsRs98gkzltg-oGA049omcb1KWlQCLcBGAsYHQ/s1600/hbo.png" tvg-type="live" group-title="Todos os canais",HBO HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8903.m3u8
-#EXTINF:-1 tvg-id="hbo.br" tvg-name="HBO HD ¹" tvg-logo="http://1.bp.blogspot.com/-KUhkg79gvtE/Xk70Ycy0l6I/AAAAAAAACFU/FSdt9HsRs98gkzltg-oGA049omcb1KWlQCLcBGAsYHQ/s1600/hbo.png" tvg-type="live" group-title="Todos os canais",065 - HBO HD ¹
+#EXTINF:-1 tvg-id="hbo.br" tvg-name="HBO HD ¹" tvg-logo="http://1.bp.blogspot.com/-KUhkg79gvtE/Xk70Ycy0l6I/AAAAAAAACFU/FSdt9HsRs98gkzltg-oGA049omcb1KWlQCLcBGAsYHQ/s1600/hbo.png" tvg-type="live" group-title="Todos os canais",HBO HD ¹
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/31862.m3u8
-#EXTINF:-1 tvg-id="hbo.mundi.br" tvg-name="HBO MUNDI FHD" tvg-logo="http://1.bp.blogspot.com/-iDOUNw5LOkk/Xk8wvRpCdNI/AAAAAAAACJU/pBSJbJCTe8QU0img-Ad3NJlUVfXGKfapQCK4BGAYYCw/s400/HBO%2BMUND.png" tvg-type="live" group-title="Todos os canais",066 - HBO MUNDI FHD
+#EXTINF:-1 tvg-id="hbo.mundi.br" tvg-name="HBO MUNDI FHD" tvg-logo="http://1.bp.blogspot.com/-iDOUNw5LOkk/Xk8wvRpCdNI/AAAAAAAACJU/pBSJbJCTe8QU0img-Ad3NJlUVfXGKfapQCK4BGAYYCw/s400/HBO%2BMUND.png" tvg-type="live" group-title="Todos os canais",HBO MUNDI FHD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8904.m3u8
-#EXTINF:-1 tvg-id="hbo.mundi.br" tvg-name="HBO MUNDI FHD H.265" tvg-logo="http://1.bp.blogspot.com/-iDOUNw5LOkk/Xk8wvRpCdNI/AAAAAAAACJU/pBSJbJCTe8QU0img-Ad3NJlUVfXGKfapQCK4BGAYYCw/s400/HBO%2BMUND.png" tvg-type="live" group-title="Todos os canais",067 - HBO MUNDI FHD H.265
+#EXTINF:-1 tvg-id="hbo.mundi.br" tvg-name="HBO MUNDI FHD H.265" tvg-logo="http://1.bp.blogspot.com/-iDOUNw5LOkk/Xk8wvRpCdNI/AAAAAAAACJU/pBSJbJCTe8QU0img-Ad3NJlUVfXGKfapQCK4BGAYYCw/s400/HBO%2BMUND.png" tvg-type="live" group-title="Todos os canais",HBO MUNDI FHD H.265
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/94384.m3u8
-#EXTINF:-1 tvg-id="hbo.mundi.br" tvg-name="HBO MUNDI HD" tvg-logo="http://1.bp.blogspot.com/-iDOUNw5LOkk/Xk8wvRpCdNI/AAAAAAAACJU/pBSJbJCTe8QU0img-Ad3NJlUVfXGKfapQCK4BGAYYCw/s400/HBO%2BMUND.png" tvg-type="live" group-title="Todos os canais",068 - HBO MUNDI HD
+#EXTINF:-1 tvg-id="hbo.mundi.br" tvg-name="HBO MUNDI HD" tvg-logo="http://1.bp.blogspot.com/-iDOUNw5LOkk/Xk8wvRpCdNI/AAAAAAAACJU/pBSJbJCTe8QU0img-Ad3NJlUVfXGKfapQCK4BGAYYCw/s400/HBO%2BMUND.png" tvg-type="live" group-title="Todos os canais",HBO MUNDI HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8905.m3u8
-#EXTINF:-1 tvg-id="hbo.mundi.br" tvg-name="HBO MUNDI HD ²" tvg-logo="http://1.bp.blogspot.com/-iDOUNw5LOkk/Xk8wvRpCdNI/AAAAAAAACJU/pBSJbJCTe8QU0img-Ad3NJlUVfXGKfapQCK4BGAYYCw/s400/HBO%2BMUND.png" tvg-type="live" group-title="Todos os canais",069 - HBO MUNDI HD ²
+#EXTINF:-1 tvg-id="hbo.mundi.br" tvg-name="HBO MUNDI HD ²" tvg-logo="http://1.bp.blogspot.com/-iDOUNw5LOkk/Xk8wvRpCdNI/AAAAAAAACJU/pBSJbJCTe8QU0img-Ad3NJlUVfXGKfapQCK4BGAYYCw/s400/HBO%2BMUND.png" tvg-type="live" group-title="Todos os canais",HBO MUNDI HD ²
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/93900.m3u8
-#EXTINF:-1 tvg-id="hbo.plus.br" tvg-name="HBO PLUS HD" tvg-logo="http://1.bp.blogspot.com/-IaVubC3e0w4/Xk70YuLghmI/AAAAAAAACFc/dfLAePYpBlwPazBj_MIh10M25XiQDMIpgCLcBGAsYHQ/s1600/hboplus.png" tvg-type="live" group-title="Todos os canais",070 - HBO PLUS HD
+#EXTINF:-1 tvg-id="hbo.plus.br" tvg-name="HBO PLUS HD" tvg-logo="http://1.bp.blogspot.com/-IaVubC3e0w4/Xk70YuLghmI/AAAAAAAACFc/dfLAePYpBlwPazBj_MIh10M25XiQDMIpgCLcBGAsYHQ/s1600/hboplus.png" tvg-type="live" group-title="Todos os canais",HBO PLUS HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/11771.ts
-#EXTINF:-1 tvg-id="hbo.plus.br" tvg-name="HBO PLUS HD ²" tvg-logo="http://1.bp.blogspot.com/-IaVubC3e0w4/Xk70YuLghmI/AAAAAAAACFc/dfLAePYpBlwPazBj_MIh10M25XiQDMIpgCLcBGAsYHQ/s1600/hboplus.png" tvg-type="live" group-title="Todos os canais",071 - HBO PLUS HD ²
+#EXTINF:-1 tvg-id="hbo.plus.br" tvg-name="HBO PLUS HD ²" tvg-logo="http://1.bp.blogspot.com/-IaVubC3e0w4/Xk70YuLghmI/AAAAAAAACFc/dfLAePYpBlwPazBj_MIh10M25XiQDMIpgCLcBGAsYHQ/s1600/hboplus.png" tvg-type="live" group-title="Todos os canais",HBO PLUS HD ²
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/31866.m3u8
-#EXTINF:-1 tvg-id="hbo.pop.br" tvg-name="HBO POP" tvg-logo="http://3.bp.blogspot.com/-cTWZC_SgeNg/Xk8w0j0Lk6I/AAAAAAAACJc/XYy3GlG6s7MGUPoSHeQ-f0ptS8qA3wmAACK4BGAYYCw/s400/HBO%2BPOP.png" tvg-type="live" group-title="Todos os canais",072 - HBO POP
+#EXTINF:-1 tvg-id="hbo.pop.br" tvg-name="HBO POP" tvg-logo="http://3.bp.blogspot.com/-cTWZC_SgeNg/Xk8w0j0Lk6I/AAAAAAAACJc/XYy3GlG6s7MGUPoSHeQ-f0ptS8qA3wmAACK4BGAYYCw/s400/HBO%2BPOP.png" tvg-type="live" group-title="Todos os canais",HBO POP
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/13533.ts
-#EXTINF:-1 tvg-id="hbo.pop.br" tvg-name="HBO POP FHD H.265" tvg-logo="http://3.bp.blogspot.com/-cTWZC_SgeNg/Xk8w0j0Lk6I/AAAAAAAACJc/XYy3GlG6s7MGUPoSHeQ-f0ptS8qA3wmAACK4BGAYYCw/s400/HBO%2BPOP.png" tvg-type="live" group-title="Todos os canais",073 - HBO POP FHD H.265
+#EXTINF:-1 tvg-id="hbo.pop.br" tvg-name="HBO POP FHD H.265" tvg-logo="http://3.bp.blogspot.com/-cTWZC_SgeNg/Xk8w0j0Lk6I/AAAAAAAACJc/XYy3GlG6s7MGUPoSHeQ-f0ptS8qA3wmAACK4BGAYYCw/s400/HBO%2BPOP.png" tvg-type="live" group-title="Todos os canais",HBO POP FHD H.265
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/94386.ts
-#EXTINF:-1 tvg-id="hbo.pop.br" tvg-name="HBO POP HD" tvg-logo="http://3.bp.blogspot.com/-cTWZC_SgeNg/Xk8w0j0Lk6I/AAAAAAAACJc/XYy3GlG6s7MGUPoSHeQ-f0ptS8qA3wmAACK4BGAYYCw/s400/HBO%2BPOP.png" tvg-type="live" group-title="Todos os canais",074 - HBO POP HD
+#EXTINF:-1 tvg-id="hbo.pop.br" tvg-name="HBO POP HD" tvg-logo="http://3.bp.blogspot.com/-cTWZC_SgeNg/Xk8w0j0Lk6I/AAAAAAAACJc/XYy3GlG6s7MGUPoSHeQ-f0ptS8qA3wmAACK4BGAYYCw/s400/HBO%2BPOP.png" tvg-type="live" group-title="Todos os canais",HBO POP HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8911.m3u8
-#EXTINF:-1 tvg-id="hbo.pop.br" tvg-name="HBO POP HD ²" tvg-logo="http://3.bp.blogspot.com/-cTWZC_SgeNg/Xk8w0j0Lk6I/AAAAAAAACJc/XYy3GlG6s7MGUPoSHeQ-f0ptS8qA3wmAACK4BGAYYCw/s400/HBO%2BPOP.png" tvg-type="live" group-title="Todos os canais",075 - HBO POP HD ²
+#EXTINF:-1 tvg-id="hbo.pop.br" tvg-name="HBO POP HD ²" tvg-logo="http://3.bp.blogspot.com/-cTWZC_SgeNg/Xk8w0j0Lk6I/AAAAAAAACJc/XYy3GlG6s7MGUPoSHeQ-f0ptS8qA3wmAACK4BGAYYCw/s400/HBO%2BPOP.png" tvg-type="live" group-title="Todos os canais",HBO POP HD ²
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/93901.m3u8
-#EXTINF:-1 tvg-id="hbo.signature.br" tvg-name="HBO SIGNATURE FHD" tvg-logo="http://3.bp.blogspot.com/-PPCtBFK9aH8/Xk8zIlyv2MI/AAAAAAAACJ4/POMyrI-OG9whF3UoiOEqS431LuwZmSVGQCK4BGAYYCw/s400/HBO%2BSIGNATURE.png" tvg-type="live" group-title="Todos os canais",076 - HBO SIGNATURE FHD
+#EXTINF:-1 tvg-id="hbo.signature.br" tvg-name="HBO SIGNATURE FHD" tvg-logo="http://3.bp.blogspot.com/-PPCtBFK9aH8/Xk8zIlyv2MI/AAAAAAAACJ4/POMyrI-OG9whF3UoiOEqS431LuwZmSVGQCK4BGAYYCw/s400/HBO%2BSIGNATURE.png" tvg-type="live" group-title="Todos os canais",HBO SIGNATURE FHD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8912.m3u8
-#EXTINF:-1 tvg-id="hbo.signature.br" tvg-name="HBO SIGNATURE HD" tvg-logo="http://3.bp.blogspot.com/-PPCtBFK9aH8/Xk8zIlyv2MI/AAAAAAAACJ4/POMyrI-OG9whF3UoiOEqS431LuwZmSVGQCK4BGAYYCw/s400/HBO%2BSIGNATURE.png" tvg-type="live" group-title="Todos os canais",077 - HBO SIGNATURE HD
+#EXTINF:-1 tvg-id="hbo.signature.br" tvg-name="HBO SIGNATURE HD" tvg-logo="http://3.bp.blogspot.com/-PPCtBFK9aH8/Xk8zIlyv2MI/AAAAAAAACJ4/POMyrI-OG9whF3UoiOEqS431LuwZmSVGQCK4BGAYYCw/s400/HBO%2BSIGNATURE.png" tvg-type="live" group-title="Todos os canais",HBO SIGNATURE HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8914.m3u8
-#EXTINF:-1 tvg-id="hbo.xtreme.br" tvg-name="HBO XTREME FHD" tvg-logo="http://3.bp.blogspot.com/-wpkT1kBB508/XmQfxsbum-I/AAAAAAAACTI/CWh7uRsUWmsEWbF8du8SchSJrkHM3-EAwCK4BGAYYCw/s400/HBO%2BXTRE.png" tvg-type="live" group-title="Todos os canais",078 - HBO XTREME FHD
+#EXTINF:-1 tvg-id="hbo.xtreme.br" tvg-name="HBO XTREME FHD" tvg-logo="http://3.bp.blogspot.com/-wpkT1kBB508/XmQfxsbum-I/AAAAAAAACTI/CWh7uRsUWmsEWbF8du8SchSJrkHM3-EAwCK4BGAYYCw/s400/HBO%2BXTRE.png" tvg-type="live" group-title="Todos os canais",HBO XTREME FHD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/13535.ts
-#EXTINF:-1 tvg-id="hbo.xtreme.br" tvg-name="HBO XTREME HD" tvg-logo="http://3.bp.blogspot.com/-wpkT1kBB508/XmQfxsbum-I/AAAAAAAACTI/CWh7uRsUWmsEWbF8du8SchSJrkHM3-EAwCK4BGAYYCw/s400/HBO%2BXTRE.png" tvg-type="live" group-title="Todos os canais",079 - HBO XTREME HD
+#EXTINF:-1 tvg-id="hbo.xtreme.br" tvg-name="HBO XTREME HD" tvg-logo="http://3.bp.blogspot.com/-wpkT1kBB508/XmQfxsbum-I/AAAAAAAACTI/CWh7uRsUWmsEWbF8du8SchSJrkHM3-EAwCK4BGAYYCw/s400/HBO%2BXTRE.png" tvg-type="live" group-title="Todos os canais",HBO XTREME HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8916.m3u8
-#EXTINF:-1 tvg-id="hgtv.br" tvg-name="HGTV HD" tvg-logo="http://topxz.live/logos/Documentarios/HGTV.png" tvg-type="live" group-title="Todos os canais",080 - HGTV HD
+#EXTINF:-1 tvg-id="hgtv.br" tvg-name="HGTV HD" tvg-logo="http://topxz.live/logos/Documentarios/HGTV.png" tvg-type="live" group-title="Todos os canais",HGTV HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/304508.ts
-#EXTINF:-1 tvg-id="lifetime.br" tvg-name="LIFETIME HD" tvg-logo="http://1.bp.blogspot.com/-wgZfmWOMWuY/XmQAYXiZ9JI/AAAAAAAACQU/Lb4tELo4R5Iv65QlzWta3f6sBcq4eg7GwCK4BGAYYCw/s400/LIFETIME.png" tvg-type="live" group-title="Todos os canais",081 - LIFETIME HD
+#EXTINF:-1 tvg-id="lifetime.br" tvg-name="LIFETIME HD" tvg-logo="http://1.bp.blogspot.com/-wgZfmWOMWuY/XmQAYXiZ9JI/AAAAAAAACQU/Lb4tELo4R5Iv65QlzWta3f6sBcq4eg7GwCK4BGAYYCw/s400/LIFETIME.png" tvg-type="live" group-title="Todos os canais",LIFETIME HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8944.m3u8
-#EXTINF:-1 tvg-id="LifetimeLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" tvg-type="live" group-title="Todos os canais",082 - Lifetime Latin America Brazil (720p)
+#EXTINF:-1 tvg-id="LifetimeLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" tvg-type="live" group-title="Todos os canais",Lifetime Latin America Brazil (720p)
 http://170.83.16.50/LIFETIME/index.m3u8
-#EXTINF:-1 tvg-id="megapix.br" tvg-name="MEGAPIX" tvg-logo="http://1.bp.blogspot.com/-KYJNJ8ofZhQ/Xk70bsae15I/AAAAAAAACF4/bu4pFKpyK3I802HKsQJEP4f8S7_KLRUXgCLcBGAsYHQ/s1600/megapix.png" tvg-type="live" group-title="Todos os canais",083 - MEGAPIX
+#EXTINF:-1 tvg-id="megapix.br" tvg-name="MEGAPIX" tvg-logo="http://1.bp.blogspot.com/-KYJNJ8ofZhQ/Xk70bsae15I/AAAAAAAACF4/bu4pFKpyK3I802HKsQJEP4f8S7_KLRUXgCLcBGAsYHQ/s1600/megapix.png" tvg-type="live" group-title="Todos os canais",MEGAPIX
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/43933.ts
-#EXTINF:-1 tvg-id="megapix.br" tvg-name="MEGAPIX FHD" tvg-logo="http://1.bp.blogspot.com/-KYJNJ8ofZhQ/Xk70bsae15I/AAAAAAAACF4/bu4pFKpyK3I802HKsQJEP4f8S7_KLRUXgCLcBGAsYHQ/s1600/megapix.png" tvg-type="live" group-title="Todos os canais",084 - MEGAPIX FHD
+#EXTINF:-1 tvg-id="megapix.br" tvg-name="MEGAPIX FHD" tvg-logo="http://1.bp.blogspot.com/-KYJNJ8ofZhQ/Xk70bsae15I/AAAAAAAACF4/bu4pFKpyK3I802HKsQJEP4f8S7_KLRUXgCLcBGAsYHQ/s1600/megapix.png" tvg-type="live" group-title="Todos os canais",MEGAPIX FHD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8961.m3u8
-#EXTINF:-1 tvg-id="megapix.br" tvg-name="MEGAPIX FHD H.265" tvg-logo="http://1.bp.blogspot.com/-KYJNJ8ofZhQ/Xk70bsae15I/AAAAAAAACF4/bu4pFKpyK3I802HKsQJEP4f8S7_KLRUXgCLcBGAsYHQ/s1600/megapix.png" tvg-type="live" group-title="Todos os canais",085 - MEGAPIX FHD H.265
+#EXTINF:-1 tvg-id="megapix.br" tvg-name="MEGAPIX FHD H.265" tvg-logo="http://1.bp.blogspot.com/-KYJNJ8ofZhQ/Xk70bsae15I/AAAAAAAACF4/bu4pFKpyK3I802HKsQJEP4f8S7_KLRUXgCLcBGAsYHQ/s1600/megapix.png" tvg-type="live" group-title="Todos os canais",MEGAPIX FHD H.265
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/107982.m3u8
-#EXTINF:-1 tvg-id="megapix.br" tvg-name="MEGAPIX HD" tvg-logo="http://1.bp.blogspot.com/-KYJNJ8ofZhQ/Xk70bsae15I/AAAAAAAACF4/bu4pFKpyK3I802HKsQJEP4f8S7_KLRUXgCLcBGAsYHQ/s1600/megapix.png" tvg-type="live" group-title="Todos os canais",086 - MEGAPIX HD
+#EXTINF:-1 tvg-id="megapix.br" tvg-name="MEGAPIX HD" tvg-logo="http://1.bp.blogspot.com/-KYJNJ8ofZhQ/Xk70bsae15I/AAAAAAAACF4/bu4pFKpyK3I802HKsQJEP4f8S7_KLRUXgCLcBGAsYHQ/s1600/megapix.png" tvg-type="live" group-title="Todos os canais",MEGAPIX HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8962.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.br@SD" tvg-logo="https://i.imgur.com/E84jnP8.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" tvg-type="live" group-title="Todos os canais",087 - Nickelodeon (Brazil) (480p)
+#EXTINF:-1 tvg-id="Nickelodeon.br@SD" tvg-logo="https://i.imgur.com/E84jnP8.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" tvg-type="live" group-title="Todos os canais",Nickelodeon (Brazil) (480p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
-#EXTINF:-1 tvg-id="off.br" tvg-name="OFF" tvg-logo="http://4.bp.blogspot.com/-ymMQqU8o9w4/XmQF4ZEEykI/AAAAAAAACRE/twbhOl3niJIoKhnYFk_-al4ULYFLKqiAgCK4BGAYYCw/s400/OFF.png" tvg-type="live" group-title="Todos os canais",088 - OFF
+#EXTINF:-1 tvg-id="off.br" tvg-name="OFF" tvg-logo="http://4.bp.blogspot.com/-ymMQqU8o9w4/XmQF4ZEEykI/AAAAAAAACRE/twbhOl3niJIoKhnYFk_-al4ULYFLKqiAgCK4BGAYYCw/s400/OFF.png" tvg-type="live" group-title="Todos os canais",OFF
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8996.ts
-#EXTINF:-1 tvg-id="off.br" tvg-name="OFF FHD" tvg-logo="http://4.bp.blogspot.com/-ymMQqU8o9w4/XmQF4ZEEykI/AAAAAAAACRE/twbhOl3niJIoKhnYFk_-al4ULYFLKqiAgCK4BGAYYCw/s400/OFF.png" tvg-type="live" group-title="Todos os canais",089 - OFF FHD
+#EXTINF:-1 tvg-id="off.br" tvg-name="OFF FHD" tvg-logo="http://4.bp.blogspot.com/-ymMQqU8o9w4/XmQF4ZEEykI/AAAAAAAACRE/twbhOl3niJIoKhnYFk_-al4ULYFLKqiAgCK4BGAYYCw/s400/OFF.png" tvg-type="live" group-title="Todos os canais",OFF FHD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8997.ts
-#EXTINF:-1 tvg-id="off.br" tvg-name="OFF HD" tvg-logo="http://4.bp.blogspot.com/-ymMQqU8o9w4/XmQF4ZEEykI/AAAAAAAACRE/twbhOl3niJIoKhnYFk_-al4ULYFLKqiAgCK4BGAYYCw/s400/OFF.png" tvg-type="live" group-title="Todos os canais",090 - OFF HD
+#EXTINF:-1 tvg-id="off.br" tvg-name="OFF HD" tvg-logo="http://4.bp.blogspot.com/-ymMQqU8o9w4/XmQF4ZEEykI/AAAAAAAACRE/twbhOl3niJIoKhnYFk_-al4ULYFLKqiAgCK4BGAYYCw/s400/OFF.png" tvg-type="live" group-title="Todos os canais",OFF HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8998.ts
-#EXTINF:-1 tvg-id="premiere.2.br" tvg-name="PREMIERE 2 FHD H.265" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",091 - PREMIERE 2 FHD H.265
+#EXTINF:-1 tvg-id="premiere.2.br" tvg-name="PREMIERE 2 FHD H.265" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",PREMIERE 2 FHD H.265
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/81582.m3u8
-#EXTINF:-1 tvg-id="premiere.3.br" tvg-name="PREMIERE 3 HD" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",092 - PREMIERE 3 HD
+#EXTINF:-1 tvg-id="premiere.3.br" tvg-name="PREMIERE 3 HD" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",PREMIERE 3 HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/69031.ts
-#EXTINF:-1 tvg-id="premiere.3.br" tvg-name="PREMIERE 3 HD ¹" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",093 - PREMIERE 3 HD ¹
+#EXTINF:-1 tvg-id="premiere.3.br" tvg-name="PREMIERE 3 HD ¹" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",PREMIERE 3 HD ¹
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/30051.m3u8
-#EXTINF:-1 tvg-id="premiere.4.br" tvg-name="PREMIERE 4 FHD" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",094 - PREMIERE 4 FHD
+#EXTINF:-1 tvg-id="premiere.4.br" tvg-name="PREMIERE 4 FHD" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",PREMIERE 4 FHD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/108295.m3u8
-#EXTINF:-1 tvg-id="premiere.4.br" tvg-name="PREMIERE 4 FHD ¹" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",095 - PREMIERE 4 FHD ¹
+#EXTINF:-1 tvg-id="premiere.4.br" tvg-name="PREMIERE 4 FHD ¹" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",PREMIERE 4 FHD ¹
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/108296.ts
-#EXTINF:-1 tvg-id="premiere.4.br" tvg-name="PREMIERE 4 FHD H.265" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",096 - PREMIERE 4 FHD H.265
+#EXTINF:-1 tvg-id="premiere.4.br" tvg-name="PREMIERE 4 FHD H.265" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",PREMIERE 4 FHD H.265
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/81616.m3u8
-#EXTINF:-1 tvg-id="premiere.4.br" tvg-name="PREMIERE 4 HD" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",097 - PREMIERE 4 HD
+#EXTINF:-1 tvg-id="premiere.4.br" tvg-name="PREMIERE 4 HD" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",PREMIERE 4 HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/108297.m3u8
-#EXTINF:-1 tvg-id="premiere.4.br" tvg-name="PREMIERE 4 HD ¹" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",098 - PREMIERE 4 HD ¹
+#EXTINF:-1 tvg-id="premiere.4.br" tvg-name="PREMIERE 4 HD ¹" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",PREMIERE 4 HD ¹
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/108298.m3u8
-#EXTINF:-1 tvg-id="premiere.4.br" tvg-name="PREMIERE 4 HD ²" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",099 - PREMIERE 4 HD ²
+#EXTINF:-1 tvg-id="premiere.4.br" tvg-name="PREMIERE 4 HD ²" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",PREMIERE 4 HD ²
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/108300.ts
-#EXTINF:-1 tvg-id="premiere.5.br" tvg-name="PREMIERE 5 FHD ¹" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",100 - PREMIERE 5 FHD ¹
+#EXTINF:-1 tvg-id="premiere.5.br" tvg-name="PREMIERE 5 FHD ¹" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",PREMIERE 5 FHD ¹
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/108302.m3u8
-#EXTINF:-1 tvg-id="premiere.5.br" tvg-name="PREMIERE 5 FHD ²" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",101 - PREMIERE 5 FHD ²
+#EXTINF:-1 tvg-id="premiere.5.br" tvg-name="PREMIERE 5 FHD ²" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",PREMIERE 5 FHD ²
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/108305.m3u8
-#EXTINF:-1 tvg-id="premiere.5.br" tvg-name="PREMIERE 5 HD" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",102 - PREMIERE 5 HD
+#EXTINF:-1 tvg-id="premiere.5.br" tvg-name="PREMIERE 5 HD" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",PREMIERE 5 HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/108303.ts
-#EXTINF:-1 tvg-id="premiere.5.br" tvg-name="PREMIERE 5 HD ¹" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",103 - PREMIERE 5 HD ¹
+#EXTINF:-1 tvg-id="premiere.5.br" tvg-name="PREMIERE 5 HD ¹" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",PREMIERE 5 HD ¹
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/108304.m3u8
-#EXTINF:-1 tvg-id="premiere.5.br" tvg-name="PREMIERE 5 HD ²" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",104 - PREMIERE 5 HD ²
+#EXTINF:-1 tvg-id="premiere.5.br" tvg-name="PREMIERE 5 HD ²" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",PREMIERE 5 HD ²
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/108306.m3u8
-#EXTINF:-1 tvg-id="premiere.6.br" tvg-name="PREMIERE 6 FHD" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",105 - PREMIERE 6 FHD
+#EXTINF:-1 tvg-id="premiere.6.br" tvg-name="PREMIERE 6 FHD" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",PREMIERE 6 FHD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/108307.m3u8
-#EXTINF:-1 tvg-id="premiere.6.br" tvg-name="PREMIERE 6 FHD H.265" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",106 - PREMIERE 6 FHD H.265
+#EXTINF:-1 tvg-id="premiere.6.br" tvg-name="PREMIERE 6 FHD H.265" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",PREMIERE 6 FHD H.265
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/82753.m3u8
-#EXTINF:-1 tvg-id="premiere.6.br" tvg-name="PREMIERE 6 HD" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",107 - PREMIERE 6 HD
+#EXTINF:-1 tvg-id="premiere.6.br" tvg-name="PREMIERE 6 HD" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",PREMIERE 6 HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/108309.m3u8
-#EXTINF:-1 tvg-id="premiere.7.br" tvg-name="PREMIERE 7 FHD ²" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",108 - PREMIERE 7 FHD ²
+#EXTINF:-1 tvg-id="premiere.7.br" tvg-name="PREMIERE 7 FHD ²" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",PREMIERE 7 FHD ²
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/108317.m3u8
-#EXTINF:-1 tvg-id="premiere.7.br" tvg-name="PREMIERE 7 HD" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",109 - PREMIERE 7 HD
+#EXTINF:-1 tvg-id="premiere.7.br" tvg-name="PREMIERE 7 HD" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",PREMIERE 7 HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/108315.m3u8
-#EXTINF:-1 tvg-id="premiere.clubes.br" tvg-name="PREMIERE CLUBES FHD H.265" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",110 - PREMIERE CLUBES FHD H.265
+#EXTINF:-1 tvg-id="premiere.clubes.br" tvg-name="PREMIERE CLUBES FHD H.265" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-type="live" group-title="Todos os canais",PREMIERE CLUBES FHD H.265
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/125438.m3u8
-#EXTINF:-1 tvg-id="SonyChannel.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" tvg-type="live" group-title="Todos os canais",111 - Sony Channel (Brazil) (720p)
+#EXTINF:-1 tvg-id="SonyChannel.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" tvg-type="live" group-title="Todos os canais",Sony Channel (Brazil) (720p)
 http://170.83.16.50/SONY_CHANNEL/index.m3u8
-#EXTINF:-1 tvg-id="sony.br" tvg-name="SONY HD ²" tvg-logo="http://1.bp.blogspot.com/-7mzrwenGEL0/XmQY1Lhuh0I/AAAAAAAACSM/KO7bzqORN4MkRz4IYz5nmmvsvpMa7AWEQCK4BGAYYCw/s400/SONY.png" tvg-type="live" group-title="Todos os canais",112 - SONY HD ²
+#EXTINF:-1 tvg-id="sony.br" tvg-name="SONY HD ²" tvg-logo="http://1.bp.blogspot.com/-7mzrwenGEL0/XmQY1Lhuh0I/AAAAAAAACSM/KO7bzqORN4MkRz4IYz5nmmvsvpMa7AWEQCK4BGAYYCw/s400/SONY.png" tvg-type="live" group-title="Todos os canais",SONY HD ²
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/35243.m3u8
-#EXTINF:-1 tvg-id="space.br" tvg-name="SPACE" tvg-logo="http://1.bp.blogspot.com/-YBl9_nxYYEg/Xk70g8w-e4I/AAAAAAAACGw/Dka4nvxveQomHzF23ECe1TTjbLrHmV7HQCLcBGAsYHQ/s1600/space.png" tvg-type="live" group-title="Todos os canais",113 - SPACE
+#EXTINF:-1 tvg-id="space.br" tvg-name="SPACE" tvg-logo="http://1.bp.blogspot.com/-YBl9_nxYYEg/Xk70g8w-e4I/AAAAAAAACGw/Dka4nvxveQomHzF23ECe1TTjbLrHmV7HQCLcBGAsYHQ/s1600/space.png" tvg-type="live" group-title="Todos os canais",SPACE
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/13585.m3u8
-#EXTINF:-1 tvg-id="space.br" tvg-name="SPACE FHD H.265" tvg-logo="http://1.bp.blogspot.com/-YBl9_nxYYEg/Xk70g8w-e4I/AAAAAAAACGw/Dka4nvxveQomHzF23ECe1TTjbLrHmV7HQCLcBGAsYHQ/s1600/space.png" tvg-type="live" group-title="Todos os canais",114 - SPACE FHD H.265
+#EXTINF:-1 tvg-id="space.br" tvg-name="SPACE FHD H.265" tvg-logo="http://1.bp.blogspot.com/-YBl9_nxYYEg/Xk70g8w-e4I/AAAAAAAACGw/Dka4nvxveQomHzF23ECe1TTjbLrHmV7HQCLcBGAsYHQ/s1600/space.png" tvg-type="live" group-title="Todos os canais",SPACE FHD H.265
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/108181.m3u8
-#EXTINF:-1 tvg-id="space.br" tvg-name="SPACE HD" tvg-logo="http://1.bp.blogspot.com/-YBl9_nxYYEg/Xk70g8w-e4I/AAAAAAAACGw/Dka4nvxveQomHzF23ECe1TTjbLrHmV7HQCLcBGAsYHQ/s1600/space.png" tvg-type="live" group-title="Todos os canais",115 - SPACE HD
+#EXTINF:-1 tvg-id="space.br" tvg-name="SPACE HD" tvg-logo="http://1.bp.blogspot.com/-YBl9_nxYYEg/Xk70g8w-e4I/AAAAAAAACGw/Dka4nvxveQomHzF23ECe1TTjbLrHmV7HQCLcBGAsYHQ/s1600/space.png" tvg-type="live" group-title="Todos os canais",SPACE HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/9102.m3u8
-#EXTINF:-1 tvg-id="space.br" tvg-name="SPACE HD ¹" tvg-logo="http://1.bp.blogspot.com/-YBl9_nxYYEg/Xk70g8w-e4I/AAAAAAAACGw/Dka4nvxveQomHzF23ECe1TTjbLrHmV7HQCLcBGAsYHQ/s1600/space.png" tvg-type="live" group-title="Todos os canais",116 - SPACE HD ¹
+#EXTINF:-1 tvg-id="space.br" tvg-name="SPACE HD ¹" tvg-logo="http://1.bp.blogspot.com/-YBl9_nxYYEg/Xk70g8w-e4I/AAAAAAAACGw/Dka4nvxveQomHzF23ECe1TTjbLrHmV7HQCLcBGAsYHQ/s1600/space.png" tvg-type="live" group-title="Todos os canais",SPACE HD ¹
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/35244.m3u8
-#EXTINF:-1 tvg-id="space.br" tvg-name="SPACE HD ²" tvg-logo="http://1.bp.blogspot.com/-YBl9_nxYYEg/Xk70g8w-e4I/AAAAAAAACGw/Dka4nvxveQomHzF23ECe1TTjbLrHmV7HQCLcBGAsYHQ/s1600/space.png" tvg-type="live" group-title="Todos os canais",117 - SPACE HD ²
+#EXTINF:-1 tvg-id="space.br" tvg-name="SPACE HD ²" tvg-logo="http://1.bp.blogspot.com/-YBl9_nxYYEg/Xk70g8w-e4I/AAAAAAAACGw/Dka4nvxveQomHzF23ECe1TTjbLrHmV7HQCLcBGAsYHQ/s1600/space.png" tvg-type="live" group-title="Todos os canais",SPACE HD ²
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/35245.m3u8
-#EXTINF:-1 tvg-id="sportv2.br" tvg-name="SPORTV 2" tvg-logo="http://1.bp.blogspot.com/-FNoe3QHwayQ/Xk70hTvFcCI/AAAAAAAACG4/Ee21A4oE-uAfcrongPBnTZwhkhKo_lA3ACLcBGAsYHQ/s1600/sportv2.png" tvg-type="live" group-title="Todos os canais",118 - SPORTV 2
+#EXTINF:-1 tvg-id="sportv2.br" tvg-name="SPORTV 2" tvg-logo="http://1.bp.blogspot.com/-FNoe3QHwayQ/Xk70hTvFcCI/AAAAAAAACG4/Ee21A4oE-uAfcrongPBnTZwhkhKo_lA3ACLcBGAsYHQ/s1600/sportv2.png" tvg-type="live" group-title="Todos os canais",SPORTV 2
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/13586.m3u8
-#EXTINF:-1 tvg-id="sportv2.br" tvg-name="SPORTV 2 FHD H.265" tvg-logo="http://1.bp.blogspot.com/-FNoe3QHwayQ/Xk70hTvFcCI/AAAAAAAACG4/Ee21A4oE-uAfcrongPBnTZwhkhKo_lA3ACLcBGAsYHQ/s1600/sportv2.png" tvg-type="live" group-title="Todos os canais",119 - SPORTV 2 FHD H.265
+#EXTINF:-1 tvg-id="sportv2.br" tvg-name="SPORTV 2 FHD H.265" tvg-logo="http://1.bp.blogspot.com/-FNoe3QHwayQ/Xk70hTvFcCI/AAAAAAAACG4/Ee21A4oE-uAfcrongPBnTZwhkhKo_lA3ACLcBGAsYHQ/s1600/sportv2.png" tvg-type="live" group-title="Todos os canais",SPORTV 2 FHD H.265
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/81592.m3u8
-#EXTINF:-1 tvg-id="sportv3.br" tvg-name="SPORTV 3 FHD H.265" tvg-logo="http://3.bp.blogspot.com/-FUk3-ex0kBg/XmULJDTD3FI/AAAAAAAACVM/mr2-8Jagpj8GeudN3N0mAALQyyI3layTQCK4BGAYYCw/s400/SPORT%2B3.png" tvg-type="live" group-title="Todos os canais",120 - SPORTV 3 FHD H.265
+#EXTINF:-1 tvg-id="sportv3.br" tvg-name="SPORTV 3 FHD H.265" tvg-logo="http://3.bp.blogspot.com/-FUk3-ex0kBg/XmULJDTD3FI/AAAAAAAACVM/mr2-8Jagpj8GeudN3N0mAALQyyI3layTQCK4BGAYYCw/s400/SPORT%2B3.png" tvg-type="live" group-title="Todos os canais",SPORTV 3 FHD H.265
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/81593.m3u8
-#EXTINF:-1 tvg-id="sportv.br" tvg-name="SPORTV FHD" tvg-logo="http://1.bp.blogspot.com/-3oX39I3AE5Q/Xk70hb83MHI/AAAAAAAACG0/xPBRbtnyn_oqMBPSH10X7XlVE_EEFGMbwCLcBGAsYHQ/s1600/sportv.png" tvg-type="live" group-title="Todos os canais",121 - SPORTV FHD
+#EXTINF:-1 tvg-id="sportv.br" tvg-name="SPORTV FHD" tvg-logo="http://1.bp.blogspot.com/-3oX39I3AE5Q/Xk70hb83MHI/AAAAAAAACG0/xPBRbtnyn_oqMBPSH10X7XlVE_EEFGMbwCLcBGAsYHQ/s1600/sportv.png" tvg-type="live" group-title="Todos os canais",SPORTV FHD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/9107.m3u8
-#EXTINF:-1 tvg-id="sportv.br" tvg-name="SPORTV FHD H.265" tvg-logo="http://1.bp.blogspot.com/-3oX39I3AE5Q/Xk70hb83MHI/AAAAAAAACG0/xPBRbtnyn_oqMBPSH10X7XlVE_EEFGMbwCLcBGAsYHQ/s1600/sportv.png" tvg-type="live" group-title="Todos os canais",122 - SPORTV FHD H.265
+#EXTINF:-1 tvg-id="sportv.br" tvg-name="SPORTV FHD H.265" tvg-logo="http://1.bp.blogspot.com/-3oX39I3AE5Q/Xk70hb83MHI/AAAAAAAACG0/xPBRbtnyn_oqMBPSH10X7XlVE_EEFGMbwCLcBGAsYHQ/s1600/sportv.png" tvg-type="live" group-title="Todos os canais",SPORTV FHD H.265
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/81591.m3u8
-#EXTINF:-1 tvg-id="sportv.br" tvg-name="SPORTV HD" tvg-logo="http://1.bp.blogspot.com/-3oX39I3AE5Q/Xk70hb83MHI/AAAAAAAACG0/xPBRbtnyn_oqMBPSH10X7XlVE_EEFGMbwCLcBGAsYHQ/s1600/sportv.png" tvg-type="live" group-title="Todos os canais",123 - SPORTV HD
+#EXTINF:-1 tvg-id="sportv.br" tvg-name="SPORTV HD" tvg-logo="http://1.bp.blogspot.com/-3oX39I3AE5Q/Xk70hb83MHI/AAAAAAAACG0/xPBRbtnyn_oqMBPSH10X7XlVE_EEFGMbwCLcBGAsYHQ/s1600/sportv.png" tvg-type="live" group-title="Todos os canais",SPORTV HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/9111.m3u8
-#EXTINF:-1 tvg-id="sportv.br" tvg-name="SPORTV HD ²" tvg-logo="http://1.bp.blogspot.com/-3oX39I3AE5Q/Xk70hb83MHI/AAAAAAAACG0/xPBRbtnyn_oqMBPSH10X7XlVE_EEFGMbwCLcBGAsYHQ/s1600/sportv.png" tvg-type="live" group-title="Todos os canais",124 - SPORTV HD ²
+#EXTINF:-1 tvg-id="sportv.br" tvg-name="SPORTV HD ²" tvg-logo="http://1.bp.blogspot.com/-3oX39I3AE5Q/Xk70hb83MHI/AAAAAAAACG0/xPBRbtnyn_oqMBPSH10X7XlVE_EEFGMbwCLcBGAsYHQ/s1600/sportv.png" tvg-type="live" group-title="Todos os canais",SPORTV HD ²
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/30127.m3u8
-#EXTINF:-1 tvg-id="studio.universal.br" tvg-name="STUDIO UNIVERSAL FHD" tvg-logo="http://1.bp.blogspot.com/-HwBnoP0mT_M/XmQbJQxtOmI/AAAAAAAACSY/iYDILTxas0AX_cw4uES3H3Pqb9S7aIGPgCK4BGAYYCw/s400/STUDIO.png" tvg-type="live" group-title="Todos os canais",125 - STUDIO UNIVERSAL FHD
+#EXTINF:-1 tvg-id="studio.universal.br" tvg-name="STUDIO UNIVERSAL FHD" tvg-logo="http://1.bp.blogspot.com/-HwBnoP0mT_M/XmQbJQxtOmI/AAAAAAAACSY/iYDILTxas0AX_cw4uES3H3Pqb9S7aIGPgCK4BGAYYCw/s400/STUDIO.png" tvg-type="live" group-title="Todos os canais",STUDIO UNIVERSAL FHD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/9115.m3u8
-#EXTINF:-1 tvg-id="studio.universal.br" tvg-name="STUDIO UNIVERSAL FHD H.265" tvg-logo="http://1.bp.blogspot.com/-HwBnoP0mT_M/XmQbJQxtOmI/AAAAAAAACSY/iYDILTxas0AX_cw4uES3H3Pqb9S7aIGPgCK4BGAYYCw/s400/STUDIO.png" tvg-type="live" group-title="Todos os canais",126 - STUDIO UNIVERSAL FHD H.265
+#EXTINF:-1 tvg-id="studio.universal.br" tvg-name="STUDIO UNIVERSAL FHD H.265" tvg-logo="http://1.bp.blogspot.com/-HwBnoP0mT_M/XmQbJQxtOmI/AAAAAAAACSY/iYDILTxas0AX_cw4uES3H3Pqb9S7aIGPgCK4BGAYYCw/s400/STUDIO.png" tvg-type="live" group-title="Todos os canais",STUDIO UNIVERSAL FHD H.265
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/108183.m3u8
-#EXTINF:-1 tvg-id="studio.universal.br" tvg-name="STUDIO UNIVERSAL HD ¹" tvg-logo="http://1.bp.blogspot.com/-HwBnoP0mT_M/XmQbJQxtOmI/AAAAAAAACSY/iYDILTxas0AX_cw4uES3H3Pqb9S7aIGPgCK4BGAYYCw/s400/STUDIO.png" tvg-type="live" group-title="Todos os canais",127 - STUDIO UNIVERSAL HD ¹
+#EXTINF:-1 tvg-id="studio.universal.br" tvg-name="STUDIO UNIVERSAL HD ¹" tvg-logo="http://1.bp.blogspot.com/-HwBnoP0mT_M/XmQbJQxtOmI/AAAAAAAACSY/iYDILTxas0AX_cw4uES3H3Pqb9S7aIGPgCK4BGAYYCw/s400/STUDIO.png" tvg-type="live" group-title="Todos os canais",STUDIO UNIVERSAL HD ¹
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/35246.m3u8
-#EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png" tvg-type="live" group-title="Todos os canais",128 - Studio Universal Latin America Brazil (720p)
+#EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png" tvg-type="live" group-title="Todos os canais",Studio Universal Latin America Brazil (720p)
 http://187.102.210.46/universo/index.m3u8
-#EXTINF:-1 tvg-id="TCM10HD.br@SD" tvg-logo="https://i.imgur.com/aMuMVvB.png" tvg-type="live" group-title="Todos os canais",129 - TCM 10 HD (1080p)
+#EXTINF:-1 tvg-id="TCM10HD.br@SD" tvg-logo="https://i.imgur.com/aMuMVvB.png" tvg-type="live" group-title="Todos os canais",TCM 10 HD (1080p)
 https://live.tcm10.com.br/tcm10hd/stream.m3u8
-#EXTINF:-1 tvg-id="tcm.br" tvg-name="TCM HD" tvg-logo="http://4.bp.blogspot.com/-pkhwk3sCDcA/XmRPXw6eTII/AAAAAAAACUY/m7bS_xJ-4w0Glc2R7wVro-mxpLtsXhz8QCK4BGAYYCw/s400/TLC.png" tvg-type="live" group-title="Todos os canais",130 - TCM HD
+#EXTINF:-1 tvg-id="tcm.br" tvg-name="TCM HD" tvg-logo="http://4.bp.blogspot.com/-pkhwk3sCDcA/XmRPXw6eTII/AAAAAAAACUY/m7bS_xJ-4w0Glc2R7wVro-mxpLtsXhz8QCK4BGAYYCw/s400/TLC.png" tvg-type="live" group-title="Todos os canais",TCM HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/9124.m3u8
-#EXTINF:-1 tvg-id="telecine.action.br" tvg-name="TELECINE ACTION" tvg-logo="http://1.bp.blogspot.com/-pIwQ4jpCaSA/Xk70h2WvMuI/AAAAAAAACG8/H7IRhohaMuIRdiA7vvJOAP8WhylZVCw8ACLcBGAsYHQ/s1600/tcaction.png" tvg-type="live" group-title="Todos os canais",131 - TELECINE ACTION
+#EXTINF:-1 tvg-id="telecine.action.br" tvg-name="TELECINE ACTION" tvg-logo="http://1.bp.blogspot.com/-pIwQ4jpCaSA/Xk70h2WvMuI/AAAAAAAACG8/H7IRhohaMuIRdiA7vvJOAP8WhylZVCw8ACLcBGAsYHQ/s1600/tcaction.png" tvg-type="live" group-title="Todos os canais",TELECINE ACTION
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/24533.ts
-#EXTINF:-1 tvg-id="TelecineAction.br@SD" tvg-logo="https://i.imgur.com/BHYWG0h.png" tvg-type="live" group-title="Todos os canais",132 - Telecine Action (1080p)
+#EXTINF:-1 tvg-id="TelecineAction.br@SD" tvg-logo="https://i.imgur.com/BHYWG0h.png" tvg-type="live" group-title="Todos os canais",Telecine Action (1080p)
 http://46.151.196.223:14326
-#EXTINF:-1 tvg-id="telecine.action.br" tvg-name="TELECINE ACTION FHD" tvg-logo="http://1.bp.blogspot.com/-pIwQ4jpCaSA/Xk70h2WvMuI/AAAAAAAACG8/H7IRhohaMuIRdiA7vvJOAP8WhylZVCw8ACLcBGAsYHQ/s1600/tcaction.png" tvg-type="live" group-title="Todos os canais",133 - TELECINE ACTION FHD
+#EXTINF:-1 tvg-id="telecine.action.br" tvg-name="TELECINE ACTION FHD" tvg-logo="http://1.bp.blogspot.com/-pIwQ4jpCaSA/Xk70h2WvMuI/AAAAAAAACG8/H7IRhohaMuIRdiA7vvJOAP8WhylZVCw8ACLcBGAsYHQ/s1600/tcaction.png" tvg-type="live" group-title="Todos os canais",TELECINE ACTION FHD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/9126.ts
-#EXTINF:-1 tvg-id="telecine.action.br" tvg-name="TELECINE ACTION HD" tvg-logo="http://1.bp.blogspot.com/-pIwQ4jpCaSA/Xk70h2WvMuI/AAAAAAAACG8/H7IRhohaMuIRdiA7vvJOAP8WhylZVCw8ACLcBGAsYHQ/s1600/tcaction.png" tvg-type="live" group-title="Todos os canais",134 - TELECINE ACTION HD
+#EXTINF:-1 tvg-id="telecine.action.br" tvg-name="TELECINE ACTION HD" tvg-logo="http://1.bp.blogspot.com/-pIwQ4jpCaSA/Xk70h2WvMuI/AAAAAAAACG8/H7IRhohaMuIRdiA7vvJOAP8WhylZVCw8ACLcBGAsYHQ/s1600/tcaction.png" tvg-type="live" group-title="Todos os canais",TELECINE ACTION HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/9127.ts
-#EXTINF:-1 tvg-id="TelecineCult.br@SD" tvg-logo="https://i.imgur.com/6GuHXnr.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" tvg-type="live" group-title="Todos os canais",135 - Telecine Cult
+#EXTINF:-1 tvg-id="TelecineCult.br@SD" tvg-logo="https://i.imgur.com/6GuHXnr.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" tvg-type="live" group-title="Todos os canais",Telecine Cult
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://45.185.15.154:9080/stream/64/index.m3u8
-#EXTINF:-1 tvg-id="TelecineFun.br@SD" tvg-logo="https://i.imgur.com/MO2Ynki.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" tvg-type="live" group-title="Todos os canais",136 - Telecine Fun
+#EXTINF:-1 tvg-id="TelecineFun.br@SD" tvg-logo="https://i.imgur.com/MO2Ynki.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" tvg-type="live" group-title="Todos os canais",Telecine Fun
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://45.185.15.154:9080/stream/63/index.m3u8
-#EXTINF:-1 tvg-id="TelecinePremium.br@SD" tvg-logo="https://i.imgur.com/uVFgIr8.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" tvg-type="live" group-title="Todos os canais",137 - Telecine Premium
+#EXTINF:-1 tvg-id="TelecinePremium.br@SD" tvg-logo="https://i.imgur.com/uVFgIr8.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" tvg-type="live" group-title="Todos os canais",Telecine Premium
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://45.185.15.154:9080/stream/28/index.m3u8
-#EXTINF:-1 tvg-id="telecine.premium.br" tvg-name="TELECINE PREMIUM" tvg-logo="http://1.bp.blogspot.com/-MDUGenGEDWY/Xk70ikb4lNI/AAAAAAAACHI/ppxKIf9EyBMqFa4gio-ZHs1-FKYODoDVQCLcBGAsYHQ/s1600/tcpremium.png" tvg-type="live" group-title="Todos os canais",138 - TELECINE PREMIUM
+#EXTINF:-1 tvg-id="telecine.premium.br" tvg-name="TELECINE PREMIUM" tvg-logo="http://1.bp.blogspot.com/-MDUGenGEDWY/Xk70ikb4lNI/AAAAAAAACHI/ppxKIf9EyBMqFa4gio-ZHs1-FKYODoDVQCLcBGAsYHQ/s1600/tcpremium.png" tvg-type="live" group-title="Todos os canais",TELECINE PREMIUM
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/24537.ts
-#EXTINF:-1 tvg-id="telecine.premium.br" tvg-name="TELECINE PREMIUM HD" tvg-logo="http://1.bp.blogspot.com/-MDUGenGEDWY/Xk70ikb4lNI/AAAAAAAACHI/ppxKIf9EyBMqFa4gio-ZHs1-FKYODoDVQCLcBGAsYHQ/s1600/tcpremium.png" tvg-type="live" group-title="Todos os canais",139 - TELECINE PREMIUM HD
+#EXTINF:-1 tvg-id="telecine.premium.br" tvg-name="TELECINE PREMIUM HD" tvg-logo="http://1.bp.blogspot.com/-MDUGenGEDWY/Xk70ikb4lNI/AAAAAAAACHI/ppxKIf9EyBMqFa4gio-ZHs1-FKYODoDVQCLcBGAsYHQ/s1600/tcpremium.png" tvg-type="live" group-title="Todos os canais",TELECINE PREMIUM HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/9134.m3u8
-#EXTINF:-1 tvg-id="TelecineTouch.br@SD" tvg-logo="https://i.imgur.com/Nky0hRo.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" tvg-type="live" group-title="Todos os canais",140 - Telecine Touch
+#EXTINF:-1 tvg-id="TelecineTouch.br@SD" tvg-logo="https://i.imgur.com/Nky0hRo.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" tvg-type="live" group-title="Todos os canais",Telecine Touch
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://45.185.15.154:9080/stream/29/index.m3u8
-#EXTINF:-1 tvg-id="telecine.touch.br" tvg-name="TELECINE TOUCH" tvg-logo="http://1.bp.blogspot.com/-xmlHLAgtCtc/Xk70jtK4nZI/AAAAAAAACHM/YTFmhUzOS3Qca5jxGg5O5-AKGgAXFbPLQCLcBGAsYHQ/s1600/tctouch.png" tvg-type="live" group-title="Todos os canais",141 - TELECINE TOUCH
+#EXTINF:-1 tvg-id="telecine.touch.br" tvg-name="TELECINE TOUCH" tvg-logo="http://1.bp.blogspot.com/-xmlHLAgtCtc/Xk70jtK4nZI/AAAAAAAACHM/YTFmhUzOS3Qca5jxGg5O5-AKGgAXFbPLQCLcBGAsYHQ/s1600/tctouch.png" tvg-type="live" group-title="Todos os canais",TELECINE TOUCH
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/24538.m3u8
-#EXTINF:-1 tvg-id="telecine.touch.br" tvg-name="TELECINE TOUCH FHD" tvg-logo="http://1.bp.blogspot.com/-xmlHLAgtCtc/Xk70jtK4nZI/AAAAAAAACHM/YTFmhUzOS3Qca5jxGg5O5-AKGgAXFbPLQCLcBGAsYHQ/s1600/tctouch.png" tvg-type="live" group-title="Todos os canais",142 - TELECINE TOUCH FHD
+#EXTINF:-1 tvg-id="telecine.touch.br" tvg-name="TELECINE TOUCH FHD" tvg-logo="http://1.bp.blogspot.com/-xmlHLAgtCtc/Xk70jtK4nZI/AAAAAAAACHM/YTFmhUzOS3Qca5jxGg5O5-AKGgAXFbPLQCLcBGAsYHQ/s1600/tctouch.png" tvg-type="live" group-title="Todos os canais",TELECINE TOUCH FHD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/9135.m3u8
-#EXTINF:-1 tvg-id="telecine.touch.br" tvg-name="TELECINE TOUCH HD" tvg-logo="http://1.bp.blogspot.com/-xmlHLAgtCtc/Xk70jtK4nZI/AAAAAAAACHM/YTFmhUzOS3Qca5jxGg5O5-AKGgAXFbPLQCLcBGAsYHQ/s1600/tctouch.png" tvg-type="live" group-title="Todos os canais",143 - TELECINE TOUCH HD
+#EXTINF:-1 tvg-id="telecine.touch.br" tvg-name="TELECINE TOUCH HD" tvg-logo="http://1.bp.blogspot.com/-xmlHLAgtCtc/Xk70jtK4nZI/AAAAAAAACHM/YTFmhUzOS3Qca5jxGg5O5-AKGgAXFbPLQCLcBGAsYHQ/s1600/tctouch.png" tvg-type="live" group-title="Todos os canais",TELECINE TOUCH HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/9136.m3u8
-#EXTINF:-1 tvg-id="TLCLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" tvg-type="live" group-title="Todos os canais",144 - TLC Latin America Brazil (720p)
+#EXTINF:-1 tvg-id="TLCLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" tvg-type="live" group-title="Todos os canais",TLC Latin America Brazil (720p)
 http://79.127.238.228:14433
-#EXTINF:-1 tvg-id="tnt.br" tvg-name="TNT HD ¹" tvg-logo="http://topxz.live/logos/Filmes_Series/TNT.png" tvg-type="live" group-title="Todos os canais",145 - TNT HD ¹
+#EXTINF:-1 tvg-id="tnt.br" tvg-name="TNT HD ¹" tvg-logo="http://topxz.live/logos/Filmes_Series/TNT.png" tvg-type="live" group-title="Todos os canais",TNT HD ¹
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/594024.m3u8
-#EXTINF:-1 tvg-id="tnt.br" tvg-name="TNT HD ²" tvg-logo="http://topxz.live/logos/Filmes_Series/TNT.png" tvg-type="live" group-title="Todos os canais",146 - TNT HD ²
+#EXTINF:-1 tvg-id="tnt.br" tvg-name="TNT HD ²" tvg-logo="http://topxz.live/logos/Filmes_Series/TNT.png" tvg-type="live" group-title="Todos os canais",TNT HD ²
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/594025.m3u8
-#EXTINF:-1 tvg-id="tnt.novelas.br" tvg-name="TNT NOVELAS" tvg-logo="http://i.postimg.cc/XYqXKpyb/tntnovelas.png" tvg-type="live" group-title="Todos os canais",147 - TNT NOVELAS
+#EXTINF:-1 tvg-id="tnt.novelas.br" tvg-name="TNT NOVELAS" tvg-logo="http://i.postimg.cc/XYqXKpyb/tntnovelas.png" tvg-type="live" group-title="Todos os canais",TNT NOVELAS
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/275101.ts
-#EXTINF:-1 tvg-id="tnt.novelas.br" tvg-name="TNT NOVELAS HD" tvg-logo="http://i.postimg.cc/XYqXKpyb/tntnovelas.png" tvg-type="live" group-title="Todos os canais",148 - TNT NOVELAS HD
+#EXTINF:-1 tvg-id="tnt.novelas.br" tvg-name="TNT NOVELAS HD" tvg-logo="http://i.postimg.cc/XYqXKpyb/tntnovelas.png" tvg-type="live" group-title="Todos os canais",TNT NOVELAS HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/275104.m3u8
-#EXTINF:-1 tvg-id="tnt.series.br" tvg-name="TNT SÉRIES" tvg-logo="http://2.bp.blogspot.com/-y7VHTV5DRjI/XmQJE5dYI6I/AAAAAAAACRc/Elj48OGVvq0c0xzuK0Ksgct432_EKU1xgCK4BGAYYCw/s400/TNT%2BSERIES.png" tvg-type="live" group-title="Todos os canais",149 - TNT SÉRIES
+#EXTINF:-1 tvg-id="tnt.series.br" tvg-name="TNT SÉRIES" tvg-logo="http://2.bp.blogspot.com/-y7VHTV5DRjI/XmQJE5dYI6I/AAAAAAAACRc/Elj48OGVvq0c0xzuK0Ksgct432_EKU1xgCK4BGAYYCw/s400/TNT%2BSERIES.png" tvg-type="live" group-title="Todos os canais",TNT SÉRIES
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/24156.ts
-#EXTINF:-1 tvg-id="tnt.series.br" tvg-name="TNT SÉRIES HD" tvg-logo="http://2.bp.blogspot.com/-y7VHTV5DRjI/XmQJE5dYI6I/AAAAAAAACRc/Elj48OGVvq0c0xzuK0Ksgct432_EKU1xgCK4BGAYYCw/s400/TNT%2BSERIES.png" tvg-type="live" group-title="Todos os canais",150 - TNT SÉRIES HD
+#EXTINF:-1 tvg-id="tnt.series.br" tvg-name="TNT SÉRIES HD" tvg-logo="http://2.bp.blogspot.com/-y7VHTV5DRjI/XmQJE5dYI6I/AAAAAAAACRc/Elj48OGVvq0c0xzuK0Ksgct432_EKU1xgCK4BGAYYCw/s400/TNT%2BSERIES.png" tvg-type="live" group-title="Todos os canais",TNT SÉRIES HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/9145.ts
-#EXTINF:-1 tvg-id="tnt.series.br" tvg-name="TNT SÉRIES HD ²" tvg-logo="http://2.bp.blogspot.com/-y7VHTV5DRjI/XmQJE5dYI6I/AAAAAAAACRc/Elj48OGVvq0c0xzuK0Ksgct432_EKU1xgCK4BGAYYCw/s400/TNT%2BSERIES.png" tvg-type="live" group-title="Todos os canais",151 - TNT SÉRIES HD ²
+#EXTINF:-1 tvg-id="tnt.series.br" tvg-name="TNT SÉRIES HD ²" tvg-logo="http://2.bp.blogspot.com/-y7VHTV5DRjI/XmQJE5dYI6I/AAAAAAAACRc/Elj48OGVvq0c0xzuK0Ksgct432_EKU1xgCK4BGAYYCw/s400/TNT%2BSERIES.png" tvg-type="live" group-title="Todos os canais",TNT SÉRIES HD ²
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/35255.m3u8
-#EXTINF:-1 tvg-id="Tooncast.us@Brazil" tvg-logo="https://i.imgur.com/3yXRbQy.png" tvg-type="live" group-title="Todos os canais",152 - Tooncast Brazil (720p)
+#EXTINF:-1 tvg-id="Tooncast.us@Brazil" tvg-logo="https://i.imgur.com/3yXRbQy.png" tvg-type="live" group-title="Todos os canais",Tooncast Brazil (720p)
 http://170.83.16.50/TOONCAST/index.m3u8
-#EXTINF:-1 tvg-id="tooncast.br" tvg-name="TOONCAST FHD" tvg-logo="http://1.bp.blogspot.com/-X81PcYk1Bh4/Xk70kb6xZLI/AAAAAAAACHU/qwKEZ7lIBq0D1CVFISjLunD5_BSKoui1gCLcBGAsYHQ/s1600/tooncast.png" tvg-type="live" group-title="Todos os canais",153 - TOONCAST FHD
+#EXTINF:-1 tvg-id="tooncast.br" tvg-name="TOONCAST FHD" tvg-logo="http://1.bp.blogspot.com/-X81PcYk1Bh4/Xk70kb6xZLI/AAAAAAAACHU/qwKEZ7lIBq0D1CVFISjLunD5_BSKoui1gCLcBGAsYHQ/s1600/tooncast.png" tvg-type="live" group-title="Todos os canais",TOONCAST FHD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/125443.m3u8
-#EXTINF:-1 tvg-id="tooncast.br" tvg-name="TOONCAST HD" tvg-logo="http://1.bp.blogspot.com/-X81PcYk1Bh4/Xk70kb6xZLI/AAAAAAAACHU/qwKEZ7lIBq0D1CVFISjLunD5_BSKoui1gCLcBGAsYHQ/s1600/tooncast.png" tvg-type="live" group-title="Todos os canais",154 - TOONCAST HD
+#EXTINF:-1 tvg-id="tooncast.br" tvg-name="TOONCAST HD" tvg-logo="http://1.bp.blogspot.com/-X81PcYk1Bh4/Xk70kb6xZLI/AAAAAAAACHU/qwKEZ7lIBq0D1CVFISjLunD5_BSKoui1gCLcBGAsYHQ/s1600/tooncast.png" tvg-type="live" group-title="Todos os canais",TOONCAST HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/9150.m3u8
-#EXTINF:-1 tvg-id="tooncast.br" tvg-name="TOONSCAST" tvg-logo="http://1.bp.blogspot.com/-X81PcYk1Bh4/Xk70kb6xZLI/AAAAAAAACHU/qwKEZ7lIBq0D1CVFISjLunD5_BSKoui1gCLcBGAsYHQ/s1600/tooncast.png" tvg-type="live" group-title="Todos os canais",155 - TOONSCAST
+#EXTINF:-1 tvg-id="tooncast.br" tvg-name="TOONSCAST" tvg-logo="http://1.bp.blogspot.com/-X81PcYk1Bh4/Xk70kb6xZLI/AAAAAAAACHU/qwKEZ7lIBq0D1CVFISjLunD5_BSKoui1gCLcBGAsYHQ/s1600/tooncast.png" tvg-type="live" group-title="Todos os canais",TOONSCAST
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/125444.m3u8
-#EXTINF:-1 tvg-id="tv.ra.tim.bum.br" tvg-name="TV RA TIM BUM" tvg-logo="http://upload.wikimedia.org/wikipedia/commons/d/de/TV_R%C3%A1-Tim-Bum.png" tvg-type="live" group-title="Todos os canais",156 - TV RA TIM BUM
+#EXTINF:-1 tvg-id="tv.ra.tim.bum.br" tvg-name="TV RA TIM BUM" tvg-logo="http://upload.wikimedia.org/wikipedia/commons/d/de/TV_R%C3%A1-Tim-Bum.png" tvg-type="live" group-title="Todos os canais",TV RA TIM BUM
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/9193.ts
-#EXTINF:-1 tvg-id="universal.br" tvg-name="UNIVERSAL CHANNEL" tvg-logo="http://1.bp.blogspot.com/-cl-zcjepRcU/Xk70nmSkZsI/AAAAAAAACH4/ROQDJ7TdojcAxCW6SVf9B1AoxlaV8KYfgCLcBGAsYHQ/s1600/universaltv.png" tvg-type="live" group-title="Todos os canais",157 - UNIVERSAL CHANNEL
+#EXTINF:-1 tvg-id="universal.br" tvg-name="UNIVERSAL CHANNEL" tvg-logo="http://1.bp.blogspot.com/-cl-zcjepRcU/Xk70nmSkZsI/AAAAAAAACH4/ROQDJ7TdojcAxCW6SVf9B1AoxlaV8KYfgCLcBGAsYHQ/s1600/universaltv.png" tvg-type="live" group-title="Todos os canais",UNIVERSAL CHANNEL
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/21683.m3u8
-#EXTINF:-1 tvg-id="universal.br" tvg-name="UNIVERSAL CHANNEL FHD" tvg-logo="http://1.bp.blogspot.com/-cl-zcjepRcU/Xk70nmSkZsI/AAAAAAAACH4/ROQDJ7TdojcAxCW6SVf9B1AoxlaV8KYfgCLcBGAsYHQ/s1600/universaltv.png" tvg-type="live" group-title="Todos os canais",158 - UNIVERSAL CHANNEL FHD
+#EXTINF:-1 tvg-id="universal.br" tvg-name="UNIVERSAL CHANNEL FHD" tvg-logo="http://1.bp.blogspot.com/-cl-zcjepRcU/Xk70nmSkZsI/AAAAAAAACH4/ROQDJ7TdojcAxCW6SVf9B1AoxlaV8KYfgCLcBGAsYHQ/s1600/universaltv.png" tvg-type="live" group-title="Todos os canais",UNIVERSAL CHANNEL FHD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/21682.m3u8
-#EXTINF:-1 tvg-id="universal.br" tvg-name="UNIVERSAL CHANNEL FHD H.265" tvg-logo="http://1.bp.blogspot.com/-cl-zcjepRcU/Xk70nmSkZsI/AAAAAAAACH4/ROQDJ7TdojcAxCW6SVf9B1AoxlaV8KYfgCLcBGAsYHQ/s1600/universaltv.png" tvg-type="live" group-title="Todos os canais",159 - UNIVERSAL CHANNEL FHD H.265
+#EXTINF:-1 tvg-id="universal.br" tvg-name="UNIVERSAL CHANNEL FHD H.265" tvg-logo="http://1.bp.blogspot.com/-cl-zcjepRcU/Xk70nmSkZsI/AAAAAAAACH4/ROQDJ7TdojcAxCW6SVf9B1AoxlaV8KYfgCLcBGAsYHQ/s1600/universaltv.png" tvg-type="live" group-title="Todos os canais",UNIVERSAL CHANNEL FHD H.265
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/108185.m3u8
-#EXTINF:-1 tvg-id="universal.br" tvg-name="UNIVERSAL CHANNEL HD" tvg-logo="http://1.bp.blogspot.com/-cl-zcjepRcU/Xk70nmSkZsI/AAAAAAAACH4/ROQDJ7TdojcAxCW6SVf9B1AoxlaV8KYfgCLcBGAsYHQ/s1600/universaltv.png" tvg-type="live" group-title="Todos os canais",160 - UNIVERSAL CHANNEL HD
+#EXTINF:-1 tvg-id="universal.br" tvg-name="UNIVERSAL CHANNEL HD" tvg-logo="http://1.bp.blogspot.com/-cl-zcjepRcU/Xk70nmSkZsI/AAAAAAAACH4/ROQDJ7TdojcAxCW6SVf9B1AoxlaV8KYfgCLcBGAsYHQ/s1600/universaltv.png" tvg-type="live" group-title="Todos os canais",UNIVERSAL CHANNEL HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/9212.m3u8
-#EXTINF:-1 tvg-id="universal.br" tvg-name="UNIVERSAL CHANNEL HD ¹" tvg-logo="http://1.bp.blogspot.com/-cl-zcjepRcU/Xk70nmSkZsI/AAAAAAAACH4/ROQDJ7TdojcAxCW6SVf9B1AoxlaV8KYfgCLcBGAsYHQ/s1600/universaltv.png" tvg-type="live" group-title="Todos os canais",161 - UNIVERSAL CHANNEL HD ¹
+#EXTINF:-1 tvg-id="universal.br" tvg-name="UNIVERSAL CHANNEL HD ¹" tvg-logo="http://1.bp.blogspot.com/-cl-zcjepRcU/Xk70nmSkZsI/AAAAAAAACH4/ROQDJ7TdojcAxCW6SVf9B1AoxlaV8KYfgCLcBGAsYHQ/s1600/universaltv.png" tvg-type="live" group-title="Todos os canais",UNIVERSAL CHANNEL HD ¹
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/35256.ts
-#EXTINF:-1 tvg-id="warner.br" tvg-name="WARNER" tvg-logo="http://1.bp.blogspot.com/-op011tmRIXQ/Xk70oGwc0-I/AAAAAAAACH8/Pf3FY0ON8Ic7PXZDKBtbiGbLJU4imuV4wCLcBGAsYHQ/s1600/warnerchannel.png" tvg-type="live" group-title="Todos os canais",162 - WARNER
+#EXTINF:-1 tvg-id="warner.br" tvg-name="WARNER" tvg-logo="http://1.bp.blogspot.com/-op011tmRIXQ/Xk70oGwc0-I/AAAAAAAACH8/Pf3FY0ON8Ic7PXZDKBtbiGbLJU4imuV4wCLcBGAsYHQ/s1600/warnerchannel.png" tvg-type="live" group-title="Todos os canais",WARNER
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/21684.ts
-#EXTINF:-1 tvg-id="warner.br" tvg-name="WARNER HD" tvg-logo="http://1.bp.blogspot.com/-op011tmRIXQ/Xk70oGwc0-I/AAAAAAAACH8/Pf3FY0ON8Ic7PXZDKBtbiGbLJU4imuV4wCLcBGAsYHQ/s1600/warnerchannel.png" tvg-type="live" group-title="Todos os canais",163 - WARNER HD
+#EXTINF:-1 tvg-id="warner.br" tvg-name="WARNER HD" tvg-logo="http://1.bp.blogspot.com/-op011tmRIXQ/Xk70oGwc0-I/AAAAAAAACH8/Pf3FY0ON8Ic7PXZDKBtbiGbLJU4imuV4wCLcBGAsYHQ/s1600/warnerchannel.png" tvg-type="live" group-title="Todos os canais",WARNER HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/9220.ts
-#EXTINF:-1 tvg-id="warner.br" tvg-name="WARNER HD ¹" tvg-logo="http://1.bp.blogspot.com/-op011tmRIXQ/Xk70oGwc0-I/AAAAAAAACH8/Pf3FY0ON8Ic7PXZDKBtbiGbLJU4imuV4wCLcBGAsYHQ/s1600/warnerchannel.png" tvg-type="live" group-title="Todos os canais",164 - WARNER HD ¹
+#EXTINF:-1 tvg-id="warner.br" tvg-name="WARNER HD ¹" tvg-logo="http://1.bp.blogspot.com/-op011tmRIXQ/Xk70oGwc0-I/AAAAAAAACH8/Pf3FY0ON8Ic7PXZDKBtbiGbLJU4imuV4wCLcBGAsYHQ/s1600/warnerchannel.png" tvg-type="live" group-title="Todos os canais",WARNER HD ¹
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/35258.ts
-#EXTINF:-1 tvg-id="warner.br" tvg-name="WARNER HD ²" tvg-logo="http://1.bp.blogspot.com/-op011tmRIXQ/Xk70oGwc0-I/AAAAAAAACH8/Pf3FY0ON8Ic7PXZDKBtbiGbLJU4imuV4wCLcBGAsYHQ/s1600/warnerchannel.png" tvg-type="live" group-title="Todos os canais",165 - WARNER HD ²
+#EXTINF:-1 tvg-id="warner.br" tvg-name="WARNER HD ²" tvg-logo="http://1.bp.blogspot.com/-op011tmRIXQ/Xk70oGwc0-I/AAAAAAAACH8/Pf3FY0ON8Ic7PXZDKBtbiGbLJU4imuV4wCLcBGAsYHQ/s1600/warnerchannel.png" tvg-type="live" group-title="Todos os canais",WARNER HD ²
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/35259.m3u8
-#EXTINF:-1 tvg-id="WooHoo.br@SD" tvg-logo="https://i.imgur.com/me622pa.png" tvg-type="live" group-title="Todos os canais",166 - WooHoo (720p)
+#EXTINF:-1 tvg-id="WooHoo.br@SD" tvg-logo="https://i.imgur.com/me622pa.png" tvg-type="live" group-title="Todos os canais",WooHoo (720p)
 http://170.83.16.50/WOOHOO/index.m3u8
-#EXTINF:-1 tvg-id="woohoo.br" tvg-name="WOOHOO FHD H.265" tvg-logo="http://3.bp.blogspot.com/-QGBXbuvWJkU/XmQHi8ltKRI/AAAAAAAACRQ/Zrr0EbyMyvILzvQ4_V59HIDsZdHiMtkpACK4BGAYYCw/s400/WOOHOO.png" tvg-type="live" group-title="Todos os canais",167 - WOOHOO FHD H.265
+#EXTINF:-1 tvg-id="woohoo.br" tvg-name="WOOHOO FHD H.265" tvg-logo="http://3.bp.blogspot.com/-QGBXbuvWJkU/XmQHi8ltKRI/AAAAAAAACRQ/Zrr0EbyMyvILzvQ4_V59HIDsZdHiMtkpACK4BGAYYCw/s400/WOOHOO.png" tvg-type="live" group-title="Todos os canais",WOOHOO FHD H.265
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/125448.m3u8
-#EXTINF:-1 tvg-id="woohoo.br" tvg-name="WOOHOO HD" tvg-logo="http://3.bp.blogspot.com/-QGBXbuvWJkU/XmQHi8ltKRI/AAAAAAAACRQ/Zrr0EbyMyvILzvQ4_V59HIDsZdHiMtkpACK4BGAYYCw/s400/WOOHOO.png" tvg-type="live" group-title="Todos os canais",168 - WOOHOO HD
+#EXTINF:-1 tvg-id="woohoo.br" tvg-name="WOOHOO HD" tvg-logo="http://3.bp.blogspot.com/-QGBXbuvWJkU/XmQHi8ltKRI/AAAAAAAACRQ/Zrr0EbyMyvILzvQ4_V59HIDsZdHiMtkpACK4BGAYYCw/s400/WOOHOO.png" tvg-type="live" group-title="Todos os canais",WOOHOO HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/9224.m3u8
-#EXTINF:-1 tvg-id="zoomoo.br" tvg-name="ZOOMOO HD" tvg-logo="http://3.bp.blogspot.com/-j5uz1zttHEo/XmUi8BK3sYI/AAAAAAAACXE/-90cQil00OUb0mhWc1mp3PjBzcunSnsdwCK4BGAYYCw/s400/zoomoo.png" tvg-type="live" group-title="Todos os canais",169 - ZOOMOO HD
+#EXTINF:-1 tvg-id="zoomoo.br" tvg-name="ZOOMOO HD" tvg-logo="http://3.bp.blogspot.com/-j5uz1zttHEo/XmUi8BK3sYI/AAAAAAAACXE/-90cQil00OUb0mhWc1mp3PjBzcunSnsdwCK4BGAYYCw/s400/zoomoo.png" tvg-type="live" group-title="Todos os canais",ZOOMOO HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/9230.m3u8
-#EXTINF:-1 tvg-id="CatveMasterTV.br@SD" tvg-logo="https://i.imgur.com/4m7Iazm.png" tvg-type="live" group-title="Todos os canais",170 - Catve Master TV (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="CatveMasterTV.br@SD" tvg-logo="https://i.imgur.com/4m7Iazm.png" tvg-type="live" group-title="Todos os canais",Catve Master TV (720p) [Not 24/7]
 https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="Catve2.br@SD" tvg-logo="https://i.imgur.com/qiVfsfB.png" tvg-type="live" group-title="Todos os canais",171 - Catve2 (720p)
+#EXTINF:-1 tvg-id="Catve2.br@SD" tvg-logo="https://i.imgur.com/qiVfsfB.png" tvg-type="live" group-title="Todos os canais",Catve2 (720p)
 https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://lut.im/8vKdYbyXez/OVc98UkvjPozTTS5.png" tvg-type="live" group-title="Todos os canais",172 - E-PARANÁ
+#EXTINF:-1 tvg-logo="https://lut.im/8vKdYbyXez/OVc98UkvjPozTTS5.png" tvg-type="live" group-title="Todos os canais",E-PARANÁ
 http://200.189.113.201/hls/tve.m3u8
-#EXTINF:-1 tvg-id="RedeTVMais.br@SD" tvg-logo="https://i.ibb.co/F0Tm2WP/2103f4c07b851d64b4c96955765a9a95.png" tvg-type="live" group-title="Todos os canais",173 - Rede TV! Mais (720p)
+#EXTINF:-1 tvg-id="RedeTVMais.br@SD" tvg-logo="https://i.ibb.co/F0Tm2WP/2103f4c07b851d64b4c96955765a9a95.png" tvg-type="live" group-title="Todos os canais",Rede TV! Mais (720p)
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
-#EXTINF:-1 tvg-id="RedeTVParana.br@SD" tvg-logo="https://i.imgur.com/D8R0Af4.png" tvg-type="live" group-title="Todos os canais",174 - RedeTV! Parana (1080p)
+#EXTINF:-1 tvg-id="RedeTVParana.br@SD" tvg-logo="https://i.imgur.com/D8R0Af4.png" tvg-type="live" group-title="Todos os canais",RedeTV! Parana (1080p)
 https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
-#EXTINF:-1 tvg-id="TVEvangelizar.br@SD" tvg-logo="https://i.imgur.com/IrYR7Kp.png" tvg-type="live" group-title="Todos os canais",175 - TV Evangelizar (720p)
+#EXTINF:-1 tvg-id="TVEvangelizar.br@SD" tvg-logo="https://i.imgur.com/IrYR7Kp.png" tvg-type="live" group-title="Todos os canais",TV Evangelizar (720p)
 http://170.83.16.50/TV_EVANGELIZAR/index.m3u8
-#EXTINF:-1 tvg-logo="http://s16.postimg.org/axul05l4l/TV_Paran.jpg" tvg-type="live" group-title="Todos os canais",176 - TV PARANÁ
+#EXTINF:-1 tvg-logo="http://s16.postimg.org/axul05l4l/TV_Paran.jpg" tvg-type="live" group-title="Todos os canais",TV PARANÁ
 http://200.189.113.201/hls/tve.m3u8
-#EXTINF:-1 tvg-logo="https://goo.gl/G7hM3f" tvg-type="live" group-title="Todos os canais",177 - TV TERCEIRO ANJO
+#EXTINF:-1 tvg-logo="https://goo.gl/G7hM3f" tvg-type="live" group-title="Todos os canais",TV TERCEIRO ANJO
 http://streamer1.streamhost.org:1935/salive/GMI3anjoh/playlist.m3u8
-#EXTINF:-1 tvg-id="TVTerceiroAnjo.br@SD" tvg-logo="https://i.imgur.com/PExKWNv.png" tvg-type="live" group-title="Todos os canais",178 - TV Terceiro Anjo (360p)
+#EXTINF:-1 tvg-id="TVTerceiroAnjo.br@SD" tvg-logo="https://i.imgur.com/PExKWNv.png" tvg-type="live" group-title="Todos os canais",TV Terceiro Anjo (360p)
 https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8
-#EXTINF:-1 tvg-id="band.br" tvg-name="BAND SP HD" tvg-logo="http://1.bp.blogspot.com/-7wD5BCJxD9Y/Xk70MQFgPEI/AAAAAAAACDQ/BpR4PcQ1ou48cOLmC77yc1mz9xkZ0zssgCLcBGAsYHQ/s1600/band_2.png" tvg-type="live" group-title="Todos os canais",179 - BAND SP HD
+#EXTINF:-1 tvg-id="band.br" tvg-name="BAND SP HD" tvg-logo="http://1.bp.blogspot.com/-7wD5BCJxD9Y/Xk70MQFgPEI/AAAAAAAACDQ/BpR4PcQ1ou48cOLmC77yc1mz9xkZ0zssgCLcBGAsYHQ/s1600/band_2.png" tvg-type="live" group-title="Todos os canais",BAND SP HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/8660.m3u8
-#EXTINF:-1 tvg-id="band.br" tvg-name="BAND SP HD ¹" tvg-logo="http://1.bp.blogspot.com/-7wD5BCJxD9Y/Xk70MQFgPEI/AAAAAAAACDQ/BpR4PcQ1ou48cOLmC77yc1mz9xkZ0zssgCLcBGAsYHQ/s1600/band_2.png" tvg-type="live" group-title="Todos os canais",180 - BAND SP HD ¹
+#EXTINF:-1 tvg-id="band.br" tvg-name="BAND SP HD ¹" tvg-logo="http://1.bp.blogspot.com/-7wD5BCJxD9Y/Xk70MQFgPEI/AAAAAAAACDQ/BpR4PcQ1ou48cOLmC77yc1mz9xkZ0zssgCLcBGAsYHQ/s1600/band_2.png" tvg-type="live" group-title="Todos os canais",BAND SP HD ¹
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/31029.ts
-#EXTINF:-1 tvg-id="cancao.nova.br" tvg-name="CANÇÃO NOVA HD" tvg-logo="http://1.bp.blogspot.com/-K1CTccK0YKk/XpYinZA_A5I/AAAAAAAACx8/98b9TudE2oktsDPA7dsO4aVQl09POAxeQCK4BGAYYCw/s400/CAN%25C3%2587AO%2BNOVA.png" tvg-type="live" group-title="Todos os canais",181 - CANÇÃO NOVA HD
+#EXTINF:-1 tvg-id="cancao.nova.br" tvg-name="CANÇÃO NOVA HD" tvg-logo="http://1.bp.blogspot.com/-K1CTccK0YKk/XpYinZA_A5I/AAAAAAAACx8/98b9TudE2oktsDPA7dsO4aVQl09POAxeQCK4BGAYYCw/s400/CAN%25C3%2587AO%2BNOVA.png" tvg-type="live" group-title="Todos os canais",CANÇÃO NOVA HD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/117824.m3u8
-#EXTINF:-1 tvg-id="jovem.pan.news.br" tvg-name="JOVEM PAN FHD ¹" tvg-logo="http://logocanais.ddns.net/Logo/jp.png" tvg-type="live" group-title="Todos os canais",182 - JOVEM PAN FHD ¹
+#EXTINF:-1 tvg-id="jovem.pan.news.br" tvg-name="JOVEM PAN FHD ¹" tvg-logo="http://logocanais.ddns.net/Logo/jp.png" tvg-type="live" group-title="Todos os canais",JOVEM PAN FHD ¹
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/167984.m3u8
-#EXTINF:-1 tvg-id="jovem.pan.news.br" tvg-name="JOVEM PAN NEWS FHD" tvg-logo="http://logocanais.ddns.net/Logo/jp.png" tvg-type="live" group-title="Todos os canais",183 - JOVEM PAN NEWS FHD
+#EXTINF:-1 tvg-id="jovem.pan.news.br" tvg-name="JOVEM PAN NEWS FHD" tvg-logo="http://logocanais.ddns.net/Logo/jp.png" tvg-type="live" group-title="Todos os canais",JOVEM PAN NEWS FHD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/108191.m3u8
-#EXTINF:-1 tvg-id="NovoTempo.br@SD" tvg-logo="" tvg-type="live" group-title="Todos os canais",184 - Novo Tempo (720p)
+#EXTINF:-1 tvg-id="NovoTempo.br@SD" tvg-logo="" tvg-type="live" group-title="Todos os canais",Novo Tempo (720p)
 http://186.219.52.187/novo_tempo/index.m3u8
-#EXTINF:-1 tvg-id="record.news.br" tvg-name="RECORD NEWS FHD" tvg-logo="http://4.bp.blogspot.com/-nwyV2Oapghc/XmUXf5cBdNI/AAAAAAAACWs/m5dRX93VsokD8xiO7QID692c8KvL8cMUQCK4BGAYYCw/s400/RECORD%2BNEW.png" tvg-type="live" group-title="Todos os canais",185 - RECORD NEWS FHD
+#EXTINF:-1 tvg-id="record.news.br" tvg-name="RECORD NEWS FHD" tvg-logo="http://4.bp.blogspot.com/-nwyV2Oapghc/XmUXf5cBdNI/AAAAAAAACWs/m5dRX93VsokD8xiO7QID692c8KvL8cMUQCK4BGAYYCw/s400/RECORD%2BNEW.png" tvg-type="live" group-title="Todos os canais",RECORD NEWS FHD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/9058.m3u8
-#EXTINF:-1 tvg-id="record.news.br" tvg-name="RECORD NEWS HD ¹" tvg-logo="http://4.bp.blogspot.com/-nwyV2Oapghc/XmUXf5cBdNI/AAAAAAAACWs/m5dRX93VsokD8xiO7QID692c8KvL8cMUQCK4BGAYYCw/s400/RECORD%2BNEW.png" tvg-type="live" group-title="Todos os canais",186 - RECORD NEWS HD ¹
+#EXTINF:-1 tvg-id="record.news.br" tvg-name="RECORD NEWS HD ¹" tvg-logo="http://4.bp.blogspot.com/-nwyV2Oapghc/XmUXf5cBdNI/AAAAAAAACWs/m5dRX93VsokD8xiO7QID692c8KvL8cMUQCK4BGAYYCw/s400/RECORD%2BNEW.png" tvg-type="live" group-title="Todos os canais",RECORD NEWS HD ¹
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/30170.m3u8
-#EXTINF:-1 tvg-id="record.br" tvg-name="RECORD SP FHD" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" tvg-type="live" group-title="Todos os canais",187 - RECORD SP FHD
+#EXTINF:-1 tvg-id="record.br" tvg-name="RECORD SP FHD" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" tvg-type="live" group-title="Todos os canais",RECORD SP FHD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/9068.m3u8
-#EXTINF:-1 tvg-id="RedeBrasil.br@SD" tvg-logo="https://i.imgur.com/TXJKwzZ.png" tvg-type="live" group-title="Todos os canais",188 - Rede Brasil (1080p)
+#EXTINF:-1 tvg-id="RedeBrasil.br@SD" tvg-logo="https://i.imgur.com/TXJKwzZ.png" tvg-type="live" group-title="Todos os canais",Rede Brasil (1080p)
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="RedeFamilia.br@SD" tvg-logo="https://i.imgur.com/7KVFCrQ.png" tvg-type="live" group-title="Todos os canais",189 - Rede Familia (720p)
+#EXTINF:-1 tvg-id="RedeFamilia.br@SD" tvg-logo="https://i.imgur.com/7KVFCrQ.png" tvg-type="live" group-title="Todos os canais",Rede Familia (720p)
 http://186.219.52.187/rede_familia/index.m3u8
-#EXTINF:-1 tvg-id="RedeGospel.br@SD" tvg-logo="https://i.imgur.com/mttSwgO.png" tvg-type="live" group-title="Todos os canais",190 - Rede Gospel (1080p)
+#EXTINF:-1 tvg-id="RedeGospel.br@SD" tvg-logo="https://i.imgur.com/mttSwgO.png" tvg-type="live" group-title="Todos os canais",Rede Gospel (1080p)
 https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
-#EXTINF:-1 tvg-id="RedeSeculo21.br@SD" tvg-logo="" tvg-type="live" group-title="Todos os canais",191 - Rede Seculo 21 (720p)
+#EXTINF:-1 tvg-id="RedeSeculo21.br@SD" tvg-logo="" tvg-type="live" group-title="Todos os canais",Rede Seculo 21 (720p)
 http://186.219.52.187/seculo21/index.m3u8
-#EXTINF:-1 tvg-id="RedeTV.br@SD" tvg-logo="https://i.imgur.com/ZJgD38F.png" tvg-type="live" group-title="Todos os canais",192 - Rede TV! SD (720p)
+#EXTINF:-1 tvg-id="RedeTV.br@SD" tvg-logo="https://i.imgur.com/ZJgD38F.png" tvg-type="live" group-title="Todos os canais",Rede TV! SD (720p)
 http://170.83.16.50/REDE_TV/index.m3u8
-#EXTINF:-1 tvg-id="RedeVida.br@SD" tvg-logo="https://i.imgur.com/mP1qfp2.png" tvg-type="live" group-title="Todos os canais",193 - Rede Vida (720p)
+#EXTINF:-1 tvg-id="RedeVida.br@SD" tvg-logo="https://i.imgur.com/mP1qfp2.png" tvg-type="live" group-title="Todos os canais",Rede Vida (720p)
 http://46.151.196.223:14244
-#EXTINF:-1 tvg-id="redetv.br" tvg-name="REDETV FHD ¹" tvg-logo="http://1.bp.blogspot.com/-HUc16HfletI/Xk70fFB40uI/AAAAAAAACGg/dBpqILiwhXEA3Fc8oQo36AIbTkKmkJZewCLcBGAsYHQ/s1600/redetv.png" tvg-type="live" group-title="Todos os canais",194 - REDETV FHD ¹
+#EXTINF:-1 tvg-id="redetv.br" tvg-name="REDETV FHD ¹" tvg-logo="http://1.bp.blogspot.com/-HUc16HfletI/Xk70fFB40uI/AAAAAAAACGg/dBpqILiwhXEA3Fc8oQo36AIbTkKmkJZewCLcBGAsYHQ/s1600/redetv.png" tvg-type="live" group-title="Todos os canais",REDETV FHD ¹
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/29125.ts
-#EXTINF:-1 tvg-id="sbt.br" tvg-name="SBT HD ¹" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" tvg-type="live" group-title="Todos os canais",195 - SBT HD ¹
+#EXTINF:-1 tvg-id="sbt.br" tvg-name="SBT HD ¹" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" tvg-type="live" group-title="Todos os canais",SBT HD ¹
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/30120.m3u8
-#EXTINF:-1 tvg-id="SBTNacional.br@SD" tvg-logo="https://i.imgur.com/tc1ALuu.png" tvg-type="live" group-title="Todos os canais",196 - SBT Nacional (1080p)
+#EXTINF:-1 tvg-id="SBTNacional.br@SD" tvg-logo="https://i.imgur.com/tc1ALuu.png" tvg-type="live" group-title="Todos os canais",SBT Nacional (1080p)
 https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
-#EXTINF:-1 tvg-id="tv.brasil.br" tvg-name="TV BRASIL FHD" tvg-logo="http://4.bp.blogspot.com/-b8D2NrA1s2c/XuaMBfQ2_DI/AAAAAAAAGTo/0RWS41wGtLUS_PQON9oJkv55C7h5SEHtwCK4BGAYYCw/s1600/TV%2BBRASIL.png" tvg-type="live" group-title="Todos os canais",197 - TV BRASIL FHD
+#EXTINF:-1 tvg-id="tv.brasil.br" tvg-name="TV BRASIL FHD" tvg-logo="http://4.bp.blogspot.com/-b8D2NrA1s2c/XuaMBfQ2_DI/AAAAAAAAGTo/0RWS41wGtLUS_PQON9oJkv55C7h5SEHtwCK4BGAYYCw/s1600/TV%2BBRASIL.png" tvg-type="live" group-title="Todos os canais",TV BRASIL FHD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/43030.m3u8
-#EXTINF:-1 tvg-id="tv.camara.br" tvg-name="TV CÂMARA" tvg-logo="http://lh3.googleusercontent.com/-GAijnROUhNU/YB1HohJOn-I/AAAAAAAAJ5w/Tdh_j1l8Qf47lzGGEwWZHUjLnsv55nBggCLcBGAsYHQ/TV%2BCamara.png" tvg-type="live" group-title="Todos os canais",198 - TV CÂMARA
+#EXTINF:-1 tvg-id="tv.camara.br" tvg-name="TV CÂMARA" tvg-logo="http://lh3.googleusercontent.com/-GAijnROUhNU/YB1HohJOn-I/AAAAAAAAJ5w/Tdh_j1l8Qf47lzGGEwWZHUjLnsv55nBggCLcBGAsYHQ/TV%2BCamara.png" tvg-type="live" group-title="Todos os canais",TV CÂMARA
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/69905.m3u8
-#EXTINF:-1 tvg-id="TVCamara.br@SD" tvg-logo="https://i.imgur.com/Sdou1Ab.png" tvg-type="live" group-title="Todos os canais",199 - TV Camara (Brazil) (1080p)
+#EXTINF:-1 tvg-id="TVCamara.br@SD" tvg-logo="https://i.imgur.com/Sdou1Ab.png" tvg-type="live" group-title="Todos os canais",TV Camara (Brazil) (1080p)
 https://stream3.camara.gov.br/tv1/manifest.m3u8
-#EXTINF:-1 tvg-id="TVCancaoNova.br@SD" tvg-logo="https://i.imgur.com/OaM9hkH.png" tvg-type="live" group-title="Todos os canais",200 - TV Cancao Nova (720p)
+#EXTINF:-1 tvg-id="TVCancaoNova.br@SD" tvg-logo="https://i.imgur.com/OaM9hkH.png" tvg-type="live" group-title="Todos os canais",TV Cancao Nova (720p)
 http://170.83.16.50/CANCAO_NOVA/index.m3u8
-#EXTINF:-1 tvg-id="tv.gazeta.br" tvg-name="TV GAZETA" tvg-logo="http://1.bp.blogspot.com/-iQw-T74c1Is/YBxY2ikKYPI/AAAAAAAAJyA/pFcciwizOj4n9q7qyN2dgv0CrwmnJZfFwCLcBGAsYHQ/s0/GASETA.png" tvg-type="live" group-title="Todos os canais",201 - TV GAZETA
+#EXTINF:-1 tvg-id="tv.gazeta.br" tvg-name="TV GAZETA" tvg-logo="http://1.bp.blogspot.com/-iQw-T74c1Is/YBxY2ikKYPI/AAAAAAAAJyA/pFcciwizOj4n9q7qyN2dgv0CrwmnJZfFwCLcBGAsYHQ/s0/GASETA.png" tvg-type="live" group-title="Todos os canais",TV GAZETA
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/67852.m3u8
-#EXTINF:-1 tvg-id="TVGazeta.br@SD" tvg-logo="https://i.imgur.com/0sksWse.png" tvg-type="live" group-title="Todos os canais",202 - TV Gazeta (720p)
+#EXTINF:-1 tvg-id="TVGazeta.br@SD" tvg-logo="https://i.imgur.com/0sksWse.png" tvg-type="live" group-title="Todos os canais",TV Gazeta (720p)
 http://186.219.52.187/gazeta/index.m3u8
-#EXTINF:-1 tvg-id="TVGloboBrasilia.br@SD" tvg-logo="" tvg-type="live" group-title="Todos os canais",203 - TV Globo Brasilia (1080p)
+#EXTINF:-1 tvg-id="TVGloboBrasilia.br@SD" tvg-logo="" tvg-type="live" group-title="Todos os canais",TV Globo Brasilia (1080p)
 http://79.127.238.228:14173
-#EXTINF:-1 tvg-id="TVJustica.br@SD" tvg-logo="https://i.imgur.com/rOQKiMO.png" tvg-type="live" group-title="Todos os canais",204 - TV Justica (720p)
+#EXTINF:-1 tvg-id="TVJustica.br@SD" tvg-logo="https://i.imgur.com/rOQKiMO.png" tvg-type="live" group-title="Todos os canais",TV Justica (720p)
 http://170.83.16.50/TV_JUSTICA/index.m3u8
-#EXTINF:-1 tvg-id="TVPaiEterno.br@SD" tvg-logo="https://i.imgur.com/iuoXchN.png" tvg-type="live" group-title="Todos os canais",205 - TV Pai Eterno (720p)
+#EXTINF:-1 tvg-id="TVPaiEterno.br@SD" tvg-logo="https://i.imgur.com/iuoXchN.png" tvg-type="live" group-title="Todos os canais",TV Pai Eterno (720p)
 http://186.219.52.187/pai_eterno/index.m3u8
-#EXTINF:-1 tvg-id="TVSenado.br@SD" tvg-logo="https://i.imgur.com/duy6waL.png" tvg-type="live" group-title="Todos os canais",206 - TV Senado (Brazil) (720p)
+#EXTINF:-1 tvg-id="TVSenado.br@SD" tvg-logo="https://i.imgur.com/duy6waL.png" tvg-type="live" group-title="Todos os canais",TV Senado (Brazil) (720p)
 http://170.83.16.50/TV_SENADO/index.m3u8
