@@ -398,6 +398,8 @@ http://governosptx.org:80/3llohwk4g9/kwf099q30o/29125.ts
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/30120.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tc1ALuu.png" tvg-type="live" group-title="Todos os canais",SBT Nacional (1080p)
 https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SBT News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/42/SBT_News_2025.svg" group-title="Todos os canais",SBT News
+https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
 #EXTINF:-1 tvg-name="TV BRASIL FHD" tvg-logo="http://4.bp.blogspot.com/-b8D2NrA1s2c/XuaMBfQ2_DI/AAAAAAAAGTo/0RWS41wGtLUS_PQON9oJkv55C7h5SEHtwCK4BGAYYCw/s1600/TV%2BBRASIL.png" tvg-type="live" group-title="Todos os canais" tvg-id="São.Paulo/SP..TV.Brasil.br",TV BRASIL FHD
 http://governosptx.org:80/3llohwk4g9/kwf099q30o/43030.m3u8
 #EXTINF:-1 tvg-name="TV CÂMARA" tvg-logo="http://lh3.googleusercontent.com/-GAijnROUhNU/YB1HohJOn-I/AAAAAAAAJ5w/Tdh_j1l8Qf47lzGGEwWZHUjLnsv55nBggCLcBGAsYHQ/TV%2BCamara.png" tvg-type="live" group-title="Todos os canais",TV CÂMARA
