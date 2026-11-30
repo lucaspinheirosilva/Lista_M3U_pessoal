@@ -418,3 +418,13 @@ http://170.83.16.50/TV_JUSTICA/index.m3u8
 http://186.219.52.187/pai_eterno/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/duy6waL.png" tvg-type="live" group-title="Todos os canais",TV Senado (Brazil) (720p)
 http://170.83.16.50/TV_SENADO/index.m3u8
+#EXTINF:-1 tvg-name="DISCOVERY CHANNEL" tvg-logo="http://1.bp.blogspot.com/-gO9KQOa5_VM/Xk70PmiUxFI/AAAAAAAACD0/bActYU1lpyUhbKJQrR-parzrrGHAVIEkgCLcBGAsYHQ/s1600/discoverychannel.png" tvg-id="São.Paulo/SP..Discovery.Channel.br" tvg-type="live" group-title="Todos os canais",DISCOVERY CHANNEL
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/13508.ts
+#EXTINF:-1 tvg-name="DISCOVERY CHANNEL ²" tvg-logo="http://1.bp.blogspot.com/-gO9KQOa5_VM/Xk70PmiUxFI/AAAAAAAACD0/bActYU1lpyUhbKJQrR-parzrrGHAVIEkgCLcBGAsYHQ/s1600/discoverychannel.png" tvg-id="São.Paulo/SP..Discovery.Channel.br" tvg-type="live" group-title="Todos os canais",DISCOVERY CHANNEL ²
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/43928.ts
+#EXTINF:-1 tvg-name="DISCOVERY CHANNEL FHD*" tvg-logo="http://1.bp.blogspot.com/-gO9KQOa5_VM/Xk70PmiUxFI/AAAAAAAACD0/bActYU1lpyUhbKJQrR-parzrrGHAVIEkgCLcBGAsYHQ/s1600/discoverychannel.png" tvg-id="São.Paulo/SP..Discovery.Channel.br" tvg-type="live" group-title="Todos os canais",DISCOVERY CHANNEL FHD*
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/131176.ts
+#EXTINF:-1 tvg-name="DISCOVERY CHANNEL HD" tvg-logo="http://1.bp.blogspot.com/-gO9KQOa5_VM/Xk70PmiUxFI/AAAAAAAACD0/bActYU1lpyUhbKJQrR-parzrrGHAVIEkgCLcBGAsYHQ/s1600/discoverychannel.png" tvg-id="São.Paulo/SP..Discovery.Channel.br" tvg-type="live" group-title="Todos os canais",DISCOVERY CHANNEL HD
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/8736.ts
+#EXTINF:-1 tvg-name="DISCOVERY CHANNEL HD ²" tvg-logo="http://1.bp.blogspot.com/-gO9KQOa5_VM/Xk70PmiUxFI/AAAAAAAACD0/bActYU1lpyUhbKJQrR-parzrrGHAVIEkgCLcBGAsYHQ/s1600/discoverychannel.png" tvg-id="São.Paulo/SP..Discovery.Channel.br" tvg-type="live" group-title="Todos os canais",DISCOVERY CHANNEL HD ²
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/30148.ts
