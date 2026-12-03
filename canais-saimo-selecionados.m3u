@@ -66,3 +66,59 @@ http://79.127.238.228:14173
 http://200.189.113.201/hls/tve.m3u8
 #EXTINF:-1 group-title="Todos os canais",TV Rá Tim Bum
 http://186.219.52.187/ratimbum/index.m3u8
+#EXTINF:-1 tvg-name="BAND NEWS FHD" tvg-logo="http://1.bp.blogspot.com/-gKeB31JX8Xo/Xk70NkypJQI/AAAAAAAACDY/WvdRe4gJKEUygQHJTlYRheW18D3S3WGDwCLcBGAsYHQ/s1600/bandnews.png" tvg-type="live" group-title="Todos os canais" tvg-id="São.Paulo/SP..Band.News.br",BAND NEWS FHD
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/108367.m3u8
+#EXTINF:-1 tvg-name="BAND SP HD" tvg-logo="http://1.bp.blogspot.com/-7wD5BCJxD9Y/Xk70MQFgPEI/AAAAAAAACDQ/BpR4PcQ1ou48cOLmC77yc1mz9xkZ0zssgCLcBGAsYHQ/s1600/band_2.png" tvg-type="live" group-title="Todos os canais",BAND SP HD
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/8660.m3u8
+#EXTINF:-1 tvg-name="CANAL BRASIL FHD" tvg-logo="http://vignette.wikia.nocookie.net/tvpediabrasil/images/c/c0/Canalbrasil.jpg/revision/latest?cb=20171106204353&path-prefix=pt-br" tvg-type="live" group-title="Todos os canais" tvg-id="São.Paulo/SP..Canal.Brasil.br",CANAL BRASIL FHD
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/8691.m3u8
+#EXTINF:-1 tvg-name="CINEMAX" tvg-logo="http://2.bp.blogspot.com/-Pv-Nhnad2FE/XmQd6C0TObI/AAAAAAAACS8/bIFwGCAlgyQPppDIppaHqzF4js5Z4F4aQCK4BGAYYCw/s400/CINEMAX.png" tvg-type="live" group-title="Todos os canais" tvg-id="São.Paulo/SP..Cinemax.br",CINEMAX
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/13505.m3u8
+#EXTINF:-1 tvg-name="DISCOVERY CHANNEL" tvg-logo="http://1.bp.blogspot.com/-gO9KQOa5_VM/Xk70PmiUxFI/AAAAAAAACD0/bActYU1lpyUhbKJQrR-parzrrGHAVIEkgCLcBGAsYHQ/s1600/discoverychannel.png" tvg-id="São.Paulo/SP..Discovery.Channel.br" tvg-type="live" group-title="Todos os canais",DISCOVERY CHANNEL
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/13508.ts
+#EXTINF:-1 tvg-name="DISCOVERY KIDS HD ¹" tvg-logo="http://1.bp.blogspot.com/-2AIyN1vVYJ4/Xk70P2tZPSI/AAAAAAAACD4/dB9uQ47TzcAMEu4qJU-lYcaBoscJWYKhgCLcBGAsYHQ/s1600/discoverykids.png" tvg-type="live" group-title="Todos os canais" tvg-id="São.Paulo/SP..Discovery.Kids.br",DISCOVERY KIDS HD ¹
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/38017.m3u8
+#EXTINF:-1 tvg-name="E! HD" tvg-logo="http://3.bp.blogspot.com/-p11362iIZW8/XmP736_KsGI/AAAAAAAACPk/ViHbgXo2BDkd_p85Qs4rWKx-nUei_z5tQCK4BGAYYCw/s400/E.png" tvg-type="live" group-title="Todos os canais" tvg-id="São.Paulo/SP..E!..br",E! HD
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/8783.ts
+#EXTINF:-1 tvg-name="HBO 2 HD ²" tvg-logo="http://1.bp.blogspot.com/-lDifYsJ1bkU/Xk70YgIlO9I/AAAAAAAACFY/H1zNEDSJMCwy4RC_c_8ol0eGstwkb4R7gCLcBGAsYHQ/s1600/hbo2.png" tvg-type="live" group-title="Todos os canais" tvg-id="São.Paulo/SP..HBO.2.br",HBO 2 HD ²
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/93899.m3u8
+#EXTINF:-1 tvg-name="HBO FAMILY FHD H.265" tvg-logo="http://3.bp.blogspot.com/-aGkAuFCyafk/Xk8yLrRrrOI/AAAAAAAACJs/i7YTgH5c8WonAcJEje8dgmN1qTB7LOZKwCK4BGAYYCw/s400/HBO%2BFAMILY.png" tvg-type="live" group-title="Todos os canais" tvg-id="São.Paulo/SP..HBO.Family.br",HBO FAMILY FHD H.265
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/94383.m3u8
+#EXTINF:-1 tvg-name="HBO FHD H.265" tvg-logo="http://1.bp.blogspot.com/-KUhkg79gvtE/Xk70Ycy0l6I/AAAAAAAACFU/FSdt9HsRs98gkzltg-oGA049omcb1KWlQCLcBGAsYHQ/s1600/hbo.png" tvg-type="live" group-title="Todos os canais" tvg-id="HBO.br",HBO FHD H.265
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/94381.m3u8
+#EXTINF:-1 tvg-name="HBO MUNDI HD ²" tvg-logo="http://1.bp.blogspot.com/-iDOUNw5LOkk/Xk8wvRpCdNI/AAAAAAAACJU/pBSJbJCTe8QU0img-Ad3NJlUVfXGKfapQCK4BGAYYCw/s400/HBO%2BMUND.png" tvg-type="live" group-title="Todos os canais" tvg-id="São.Paulo/SP..HBO.MUNDI.HD.br",HBO MUNDI HD ²
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/93900.m3u8
+#EXTINF:-1 tvg-name="HBO PLUS HD ²" tvg-logo="http://1.bp.blogspot.com/-IaVubC3e0w4/Xk70YuLghmI/AAAAAAAACFc/dfLAePYpBlwPazBj_MIh10M25XiQDMIpgCLcBGAsYHQ/s1600/hboplus.png" tvg-type="live" group-title="Todos os canais" tvg-id="HBO+.br",HBO PLUS HD ²
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/31866.m3u8
+#EXTINF:-1 tvg-name="HBO POP HD ²" tvg-logo="http://3.bp.blogspot.com/-cTWZC_SgeNg/Xk8w0j0Lk6I/AAAAAAAACJc/XYy3GlG6s7MGUPoSHeQ-f0ptS8qA3wmAACK4BGAYYCw/s400/HBO%2BPOP.png" tvg-type="live" group-title="Todos os canais" tvg-id="São.Paulo/SP..Hbo.Pop.br",HBO POP HD ²
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/93901.m3u8
+#EXTINF:-1 tvg-name="HBO XTREME FHD" tvg-logo="http://3.bp.blogspot.com/-wpkT1kBB508/XmQfxsbum-I/AAAAAAAACTI/CWh7uRsUWmsEWbF8du8SchSJrkHM3-EAwCK4BGAYYCw/s400/HBO%2BXTRE.png" tvg-type="live" group-title="Todos os canais" tvg-id="São.Paulo/SP..HBO.Xtreme.br",HBO XTREME FHD
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/13535.ts
+#EXTINF:-1 tvg-name="HGTV HD" tvg-logo="http://topxz.live/logos/Documentarios/HGTV.png" tvg-type="live" group-title="Todos os canais" tvg-id="São.Paulo/SP..HGTV.br",HGTV HD
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/304508.ts
+#EXTINF:-1 tvg-name="LIFETIME HD" tvg-logo="http://1.bp.blogspot.com/-wgZfmWOMWuY/XmQAYXiZ9JI/AAAAAAAACQU/Lb4tELo4R5Iv65QlzWta3f6sBcq4eg7GwCK4BGAYYCw/s400/LIFETIME.png" tvg-type="live" group-title="Todos os canais" tvg-id="São.Paulo/SP..Lifetime.HD.br",LIFETIME HD
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/8944.m3u8
+#EXTINF:-1 tvg-name="MEGAPIX FHD" tvg-logo="http://1.bp.blogspot.com/-KYJNJ8ofZhQ/Xk70bsae15I/AAAAAAAACF4/bu4pFKpyK3I802HKsQJEP4f8S7_KLRUXgCLcBGAsYHQ/s1600/megapix.png" tvg-type="live" group-title="Todos os canais" tvg-id="São.Paulo/SP..Megapix.br",MEGAPIX FHD
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/8961.m3u8
+#EXTINF:-1 tvg-name="SONY HD ²" tvg-logo="http://1.bp.blogspot.com/-7mzrwenGEL0/XmQY1Lhuh0I/AAAAAAAACSM/KO7bzqORN4MkRz4IYz5nmmvsvpMa7AWEQCK4BGAYYCw/s400/SONY.png" tvg-type="live" group-title="Todos os canais" tvg-id="São.Paulo/SP..Sony.br",SONY HD ²
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/35243.m3u8
+#EXTINF:-1 tvg-name="SPACE FHD H.265" tvg-logo="http://1.bp.blogspot.com/-YBl9_nxYYEg/Xk70g8w-e4I/AAAAAAAACGw/Dka4nvxveQomHzF23ECe1TTjbLrHmV7HQCLcBGAsYHQ/s1600/space.png" tvg-type="live" group-title="Todos os canais" tvg-id="São.Paulo/SP..Space.br",SPACE FHD H.265
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/108181.m3u8
+#EXTINF:-1 tvg-name="TCM HD" tvg-logo="http://4.bp.blogspot.com/-pkhwk3sCDcA/XmRPXw6eTII/AAAAAAAACUY/m7bS_xJ-4w0Glc2R7wVro-mxpLtsXhz8QCK4BGAYYCw/s400/TLC.png" tvg-type="live" group-title="Todos os canais" tvg-id="São.Paulo/SP..TCM.br",TCM HD
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/9124.m3u8
+#EXTINF:-1 tvg-name="TNT HD ¹" tvg-logo="http://topxz.live/logos/Filmes_Series/TNT.png" tvg-type="live" group-title="Todos os canais" tvg-id="São.Paulo/SP..TNT.br",TNT HD ¹
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/594024.m3u8
+#EXTINF:-1 tvg-name="TNT NOVELAS HD" tvg-logo="http://i.postimg.cc/XYqXKpyb/tntnovelas.png" tvg-type="live" group-title="Todos os canais" tvg-id="São.Paulo/SP..Tnt.novelas.br",TNT NOVELAS HD
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/275104.m3u8
+#EXTINF:-1 tvg-name="TNT SÉRIES HD ²" tvg-logo="http://2.bp.blogspot.com/-y7VHTV5DRjI/XmQJE5dYI6I/AAAAAAAACRc/Elj48OGVvq0c0xzuK0Ksgct432_EKU1xgCK4BGAYYCw/s400/TNT%2BSERIES.png" tvg-type="live" group-title="Todos os canais",TNT SÉRIES HD ²
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/35255.m3u8
+#EXTINF:-1 tvg-name="UNIVERSAL CHANNEL HD ¹" tvg-logo="http://1.bp.blogspot.com/-cl-zcjepRcU/Xk70nmSkZsI/AAAAAAAACH4/ROQDJ7TdojcAxCW6SVf9B1AoxlaV8KYfgCLcBGAsYHQ/s1600/universaltv.png" tvg-type="live" group-title="Todos os canais",UNIVERSAL CHANNEL HD ¹
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/35256.ts
+#EXTINF:-1 tvg-name="WARNER" tvg-logo="http://1.bp.blogspot.com/-op011tmRIXQ/Xk70oGwc0-I/AAAAAAAACH8/Pf3FY0ON8Ic7PXZDKBtbiGbLJU4imuV4wCLcBGAsYHQ/s1600/warnerchannel.png" tvg-type="live" group-title="Todos os canais" tvg-id="São.Paulo/SP..Warner.Channel.br",WARNER
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/21684.ts
+#EXTINF:-1 tvg-name="ZOOMOO HD" tvg-logo="http://3.bp.blogspot.com/-j5uz1zttHEo/XmUi8BK3sYI/AAAAAAAACXE/-90cQil00OUb0mhWc1mp3PjBzcunSnsdwCK4BGAYYCw/s400/zoomoo.png" tvg-type="live" group-title="Todos os canais" tvg-id="São.Paulo/SP..ZooMoo.br",ZOOMOO HD
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/9230.m3u8
+#EXTINF:-1 group-title="Canais recuperados",Studio Universal
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/9115.m3u8
+#EXTINF:-1 group-title="Canais recuperados",Tooncast
+http://170.83.16.50/TOONCAST/index.m3u8
